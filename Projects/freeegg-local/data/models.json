@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-28",
+  "version": "2026-11-29",
   "models": [
     {
       "id": "claude-fable-5-2",
@@ -182,8 +182,8 @@
       "name": "Kimi K3.1 Pro",
       "vendor": "Moonshot AI",
       "releasedAt": "2026-10-23",
-      "inputCost": 0.2403,
-      "outputCost": 8.4023,
+      "inputCost": 0.253,
+      "outputCost": 8.8,
       "score": 67.9,
       "source": "freeegg",
       "localEdit": false
