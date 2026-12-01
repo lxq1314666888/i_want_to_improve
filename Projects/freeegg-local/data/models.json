@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-30",
+  "version": "2026-12-01",
   "models": [
     {
       "id": "claude-fable-5-2",
@@ -79,6 +79,17 @@
       "localEdit": false
     },
     {
+      "id": "gpt-6-2-sol",
+      "name": "GPT-6.2 Sol",
+      "vendor": "OpenAI",
+      "releasedAt": "2026-11-17",
+      "inputCost": 2,
+      "outputCost": 10,
+      "score": 72.8,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
       "id": "claude-fable-5-1",
       "name": "Claude Fable 5.1",
       "vendor": "Anthropic",
@@ -101,17 +112,6 @@
       "localEdit": false
     },
     {
-      "id": "gpt-6-2-sol",
-      "name": "GPT-6.2 Sol",
-      "vendor": "OpenAI",
-      "releasedAt": "2026-11-17",
-      "inputCost": 2,
-      "outputCost": 10,
-      "score": 72.2,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
       "id": "claude-sonnet-5-5",
       "name": "Claude Sonnet 5.5",
       "vendor": "Anthropic",
@@ -129,7 +129,7 @@
       "releasedAt": "2026-09-29",
       "inputCost": 2,
       "outputCost": 10,
-      "score": 71.7,
+      "score": 71.6,
       "source": "freeegg",
       "localEdit": false
     },
@@ -248,8 +248,8 @@
       "name": "DeepSeek V4.1 Flash 1017",
       "vendor": "DeepSeek",
       "releasedAt": "2026-10-17",
-      "inputCost": 0.15,
-      "outputCost": 0.6,
+      "inputCost": 0.02,
+      "outputCost": 0.2,
       "score": 65.3,
       "source": "freeegg",
       "localEdit": false
@@ -283,7 +283,7 @@
       "releasedAt": "2026-09-02",
       "inputCost": 0.825,
       "outputCost": 4.125,
-      "score": 64.1,
+      "score": 64,
       "source": "freeegg",
       "localEdit": false
     },
