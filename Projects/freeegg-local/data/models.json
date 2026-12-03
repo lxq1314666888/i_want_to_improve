@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-02",
+  "version": "2026-12-03",
   "models": [
     {
       "id": "claude-fable-5-2",
@@ -35,23 +35,23 @@
       "localEdit": false
     },
     {
-      "id": "claude-opus-5-5",
-      "name": "Claude Opus 5.5",
-      "vendor": "Anthropic",
-      "releasedAt": "2026-09-17",
-      "inputCost": 4,
-      "outputCost": 20,
-      "score": 74.9,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
       "id": "gpt-6-2-astra",
       "name": "GPT-6.2 Astra",
       "vendor": "OpenAI",
       "releasedAt": "2026-11-17",
       "inputCost": 8,
       "outputCost": 40,
+      "score": 74.9,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "vendor": "Anthropic",
+      "releasedAt": "2026-09-17",
+      "inputCost": 4,
+      "outputCost": 20,
       "score": 74.9,
       "source": "freeegg",
       "localEdit": false
@@ -107,7 +107,7 @@
       "releasedAt": "2026-09-30",
       "inputCost": 4,
       "outputCost": 20,
-      "score": 72.6,
+      "score": 72.5,
       "source": "freeegg",
       "localEdit": false
     },
@@ -129,7 +129,7 @@
       "releasedAt": "2026-09-29",
       "inputCost": 2,
       "outputCost": 10,
-      "score": 71.7,
+      "score": 71.6,
       "source": "freeegg",
       "localEdit": false
     },
@@ -195,7 +195,7 @@
       "releasedAt": "2026-10-12",
       "inputCost": 4,
       "outputCost": 20,
-      "score": 67.9,
+      "score": 67.8,
       "source": "freeegg",
       "localEdit": false
     },
@@ -217,7 +217,7 @@
       "releasedAt": "2026-11-04",
       "inputCost": 0.417,
       "outputCost": 1.2505,
-      "score": 66.5,
+      "score": 66.4,
       "source": "freeegg",
       "localEdit": false
     },
