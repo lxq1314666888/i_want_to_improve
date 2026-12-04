@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-03",
+  "version": "2026-12-04",
   "models": [
     {
       "id": "claude-fable-5-2",
@@ -8,7 +8,7 @@
       "releasedAt": "2026-11-09",
       "inputCost": 8,
       "outputCost": 40,
-      "score": 78.3,
+      "score": 79.5,
       "source": "freeegg",
       "localEdit": false
     },
@@ -19,7 +19,7 @@
       "releasedAt": "2026-11-18",
       "inputCost": 3,
       "outputCost": 15,
-      "score": 77.3,
+      "score": 77.2,
       "source": "freeegg",
       "localEdit": false
     },
@@ -30,7 +30,18 @@
       "releasedAt": "2026-10-28",
       "inputCost": 4,
       "outputCost": 20,
-      "score": 76.6,
+      "score": 76.7,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "vendor": "Anthropic",
+      "releasedAt": "2026-09-17",
+      "inputCost": 4,
+      "outputCost": 20,
+      "score": 75.3,
       "source": "freeegg",
       "localEdit": false
     },
@@ -46,24 +57,13 @@
       "localEdit": false
     },
     {
-      "id": "claude-opus-5-5",
-      "name": "Claude Opus 5.5",
-      "vendor": "Anthropic",
-      "releasedAt": "2026-09-17",
-      "inputCost": 4,
-      "outputCost": 20,
-      "score": 74.9,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
       "id": "gpt-6-astra",
       "name": "GPT-6 Astra",
       "vendor": "OpenAI",
       "releasedAt": "2026-09-03",
       "inputCost": 10,
       "outputCost": 50,
-      "score": 73.5,
+      "score": 73.9,
       "source": "freeegg",
       "localEdit": false
     },
@@ -74,7 +74,7 @@
       "releasedAt": "2026-11-12",
       "inputCost": 1.5,
       "outputCost": 7.5,
-      "score": 73.1,
+      "score": 73.5,
       "source": "freeegg",
       "localEdit": false
     },
@@ -85,7 +85,7 @@
       "releasedAt": "2026-11-17",
       "inputCost": 2,
       "outputCost": 10,
-      "score": 72.8,
+      "score": 73.4,
       "source": "freeegg",
       "localEdit": false
     },
@@ -96,18 +96,7 @@
       "releasedAt": "2026-09-01",
       "inputCost": 10,
       "outputCost": 50,
-      "score": 72.7,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "gemini-4-argon",
-      "name": "Gemini 4 Argon",
-      "vendor": "Google",
-      "releasedAt": "2026-09-30",
-      "inputCost": 4,
-      "outputCost": 20,
-      "score": 72.5,
+      "score": 73,
       "source": "freeegg",
       "localEdit": false
     },
@@ -118,7 +107,7 @@
       "releasedAt": "2026-09-28",
       "inputCost": 2,
       "outputCost": 10,
-      "score": 71.7,
+      "score": 72.4,
       "source": "freeegg",
       "localEdit": false
     },
@@ -129,7 +118,18 @@
       "releasedAt": "2026-09-29",
       "inputCost": 2,
       "outputCost": 10,
-      "score": 71.6,
+      "score": 72.1,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "vendor": "Google",
+      "releasedAt": "2026-09-30",
+      "inputCost": 4,
+      "outputCost": 20,
+      "score": 72.1,
       "source": "freeegg",
       "localEdit": false
     },
@@ -140,18 +140,18 @@
       "releasedAt": "2026-07-24",
       "inputCost": 5,
       "outputCost": 25,
-      "score": 70.4,
+      "score": 69.8,
       "source": "freeegg",
       "localEdit": false
     },
     {
-      "id": "qwen4-max",
-      "name": "Qwen4 Max",
-      "vendor": "Alibaba",
-      "releasedAt": "2026-11-16",
-      "inputCost": 1.425,
-      "outputCost": 4.275,
-      "score": 68.9,
+      "id": "gpt-6-1-terra",
+      "name": "GPT-6.1 Terra",
+      "vendor": "OpenAI",
+      "releasedAt": "2026-10-26",
+      "inputCost": 1,
+      "outputCost": 5,
+      "score": 69.2,
       "source": "freeegg",
       "localEdit": false
     },
@@ -167,24 +167,13 @@
       "localEdit": false
     },
     {
-      "id": "gpt-6-1-terra",
-      "name": "GPT-6.1 Terra",
-      "vendor": "OpenAI",
-      "releasedAt": "2026-10-26",
-      "inputCost": 1,
-      "outputCost": 5,
-      "score": 68.4,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "kimi-k3-1-pro",
-      "name": "Kimi K3.1 Pro",
-      "vendor": "Moonshot AI",
-      "releasedAt": "2026-10-23",
-      "inputCost": 0.253,
-      "outputCost": 8.8,
-      "score": 67.9,
+      "id": "qwen4-max",
+      "name": "Qwen4 Max",
+      "vendor": "Alibaba",
+      "releasedAt": "2026-11-16",
+      "inputCost": 1.425,
+      "outputCost": 4.275,
+      "score": 68.7,
       "source": "freeegg",
       "localEdit": false
     },
@@ -195,7 +184,18 @@
       "releasedAt": "2026-10-12",
       "inputCost": 4,
       "outputCost": 20,
-      "score": 67.8,
+      "score": 68.1,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "vendor": "Moonshot AI",
+      "releasedAt": "2026-10-23",
+      "inputCost": 0.253,
+      "outputCost": 8.8,
+      "score": 68,
       "source": "freeegg",
       "localEdit": false
     },
@@ -206,7 +206,7 @@
       "releasedAt": "2026-07-09",
       "inputCost": 5,
       "outputCost": 30,
-      "score": 66.6,
+      "score": 67.2,
       "source": "freeegg",
       "localEdit": false
     },
@@ -217,7 +217,7 @@
       "releasedAt": "2026-11-04",
       "inputCost": 0.417,
       "outputCost": 1.2505,
-      "score": 66.4,
+      "score": 67,
       "source": "freeegg",
       "localEdit": false
     },
@@ -228,18 +228,7 @@
       "releasedAt": "2026-09-22",
       "inputCost": 2,
       "outputCost": 10,
-      "score": 66.1,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "muse-ember",
-      "name": "Muse Ember",
-      "vendor": "Meta",
-      "releasedAt": "2026-11-09",
-      "inputCost": 0.1,
-      "outputCost": 0.5,
-      "score": 66,
+      "score": 66.4,
       "source": "freeegg",
       "localEdit": false
     },
@@ -250,7 +239,29 @@
       "releasedAt": "2026-10-17",
       "inputCost": 0.02,
       "outputCost": 0.2,
-      "score": 65.4,
+      "score": 66,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "muse-ember",
+      "name": "Muse Ember",
+      "vendor": "Meta",
+      "releasedAt": "2026-11-09",
+      "inputCost": 0.1,
+      "outputCost": 0.5,
+      "score": 65.5,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "vendor": "Amazon",
+      "releasedAt": "2026-12-01",
+      "inputCost": 1,
+      "outputCost": 3,
+      "score": 65,
       "source": "freeegg",
       "localEdit": false
     },
@@ -261,7 +272,7 @@
       "releasedAt": "2026-09-02",
       "inputCost": 1.25,
       "outputCost": 4.25,
-      "score": 64.8,
+      "score": 64.3,
       "source": "freeegg",
       "localEdit": false
     },
@@ -272,7 +283,18 @@
       "releasedAt": "2026-09-21",
       "inputCost": 2,
       "outputCost": 6,
-      "score": 64.1,
+      "score": 63.9,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "glm-5-3",
+      "name": "GLM-5.3",
+      "vendor": "Z.ai",
+      "releasedAt": "2026-08-18",
+      "inputCost": 0.0697,
+      "outputCost": 1.4,
+      "score": 63.8,
       "source": "freeegg",
       "localEdit": false
     },
@@ -283,7 +305,29 @@
       "releasedAt": "2026-09-02",
       "inputCost": 0.825,
       "outputCost": 4.125,
-      "score": 64.1,
+      "score": 63.7,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "qwen3-8-max-0902",
+      "name": "Qwen3.8 Max 0902",
+      "vendor": "Alibaba",
+      "releasedAt": "2026-09-01",
+      "inputCost": 2,
+      "outputCost": 6,
+      "score": 63.5,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "qwen3-8-max",
+      "name": "Qwen3.8 Max",
+      "vendor": "Alibaba",
+      "releasedAt": "2026-07-19",
+      "inputCost": 2,
+      "outputCost": 6,
+      "score": 63.1,
       "source": "freeegg",
       "localEdit": false
     },
@@ -310,17 +354,6 @@
       "localEdit": false
     },
     {
-      "id": "glm-5-3",
-      "name": "GLM-5.3",
-      "vendor": "Z.ai",
-      "releasedAt": "2026-08-18",
-      "inputCost": 0.0699,
-      "outputCost": 1.4,
-      "score": 63.4,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
       "id": "claude-opus-4-8",
       "name": "Claude Opus 4.8",
       "vendor": "Anthropic",
@@ -343,17 +376,6 @@
       "localEdit": false
     },
     {
-      "id": "qwen3-8-max-0902",
-      "name": "Qwen3.8 Max 0902",
-      "vendor": "Alibaba",
-      "releasedAt": "2026-09-01",
-      "inputCost": 2,
-      "outputCost": 6,
-      "score": 63.4,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
       "id": "mimo-v2-6-pro",
       "name": "MiMo-V2.6-Pro",
       "vendor": "Xiaomi",
@@ -372,17 +394,6 @@
       "inputCost": 0.75,
       "outputCost": 3.75,
       "score": 62.7,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "qwen3-8-max",
-      "name": "Qwen3.8 Max",
-      "vendor": "Alibaba",
-      "releasedAt": "2026-07-19",
-      "inputCost": 2,
-      "outputCost": 6,
-      "score": 62.4,
       "source": "freeegg",
       "localEdit": false
     },
