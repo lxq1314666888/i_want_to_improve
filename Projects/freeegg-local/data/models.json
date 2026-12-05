@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-04",
+  "version": "2026-12-05",
   "models": [
     {
       "id": "claude-fable-5-2",
@@ -8,7 +8,7 @@
       "releasedAt": "2026-11-09",
       "inputCost": 8,
       "outputCost": 40,
-      "score": 79.5,
+      "score": 79.9,
       "source": "freeegg",
       "localEdit": false
     },
@@ -19,7 +19,7 @@
       "releasedAt": "2026-11-18",
       "inputCost": 3,
       "outputCost": 15,
-      "score": 77.2,
+      "score": 78.2,
       "source": "freeegg",
       "localEdit": false
     },
@@ -30,7 +30,7 @@
       "releasedAt": "2026-10-28",
       "inputCost": 4,
       "outputCost": 20,
-      "score": 76.7,
+      "score": 77,
       "source": "freeegg",
       "localEdit": false
     },
@@ -41,7 +41,7 @@
       "releasedAt": "2026-09-17",
       "inputCost": 4,
       "outputCost": 20,
-      "score": 75.3,
+      "score": 75.5,
       "source": "freeegg",
       "localEdit": false
     },
@@ -52,7 +52,7 @@
       "releasedAt": "2026-11-17",
       "inputCost": 8,
       "outputCost": 40,
-      "score": 74.9,
+      "score": 75,
       "source": "freeegg",
       "localEdit": false
     },
@@ -63,18 +63,7 @@
       "releasedAt": "2026-09-03",
       "inputCost": 10,
       "outputCost": 50,
-      "score": 73.9,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "gemini-4-hydrogen",
-      "name": "Gemini 4 Hydrogen",
-      "vendor": "Google",
-      "releasedAt": "2026-11-12",
-      "inputCost": 1.5,
-      "outputCost": 7.5,
-      "score": 73.5,
+      "score": 74.3,
       "source": "freeegg",
       "localEdit": false
     },
@@ -85,7 +74,18 @@
       "releasedAt": "2026-11-17",
       "inputCost": 2,
       "outputCost": 10,
-      "score": 73.4,
+      "score": 73.7,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "vendor": "Google",
+      "releasedAt": "2026-11-12",
+      "inputCost": 1.5,
+      "outputCost": 7.5,
+      "score": 73.6,
       "source": "freeegg",
       "localEdit": false
     },
@@ -96,7 +96,7 @@
       "releasedAt": "2026-09-01",
       "inputCost": 10,
       "outputCost": 50,
-      "score": 73,
+      "score": 73.1,
       "source": "freeegg",
       "localEdit": false
     },
@@ -107,7 +107,7 @@
       "releasedAt": "2026-09-28",
       "inputCost": 2,
       "outputCost": 10,
-      "score": 72.4,
+      "score": 72.6,
       "source": "freeegg",
       "localEdit": false
     },
@@ -118,7 +118,7 @@
       "releasedAt": "2026-09-29",
       "inputCost": 2,
       "outputCost": 10,
-      "score": 72.1,
+      "score": 72.4,
       "source": "freeegg",
       "localEdit": false
     },
@@ -134,35 +134,24 @@
       "localEdit": false
     },
     {
+      "id": "minimax-m4",
+      "name": "MiniMax-M4",
+      "vendor": "MiniMax",
+      "releasedAt": "2026-12-03",
+      "inputCost": 0.8,
+      "outputCost": 3.1,
+      "score": 70.1,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
       "id": "claude-opus-5",
       "name": "Claude Opus 5",
       "vendor": "Anthropic",
       "releasedAt": "2026-07-24",
       "inputCost": 5,
       "outputCost": 25,
-      "score": 69.8,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "gpt-6-1-terra",
-      "name": "GPT-6.1 Terra",
-      "vendor": "OpenAI",
-      "releasedAt": "2026-10-26",
-      "inputCost": 1,
-      "outputCost": 5,
-      "score": 69.2,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "claude-fable-5",
-      "name": "Claude Fable 5",
-      "vendor": "Anthropic",
-      "releasedAt": "2026-06-09",
-      "inputCost": 10,
-      "outputCost": 50,
-      "score": 68.8,
+      "score": 69.4,
       "source": "freeegg",
       "localEdit": false
     },
@@ -173,7 +162,18 @@
       "releasedAt": "2026-11-16",
       "inputCost": 1.425,
       "outputCost": 4.275,
-      "score": 68.7,
+      "score": 69.3,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "gpt-6-1-terra",
+      "name": "GPT-6.1 Terra",
+      "vendor": "OpenAI",
+      "releasedAt": "2026-10-26",
+      "inputCost": 1,
+      "outputCost": 5,
+      "score": 68.9,
       "source": "freeegg",
       "localEdit": false
     },
@@ -184,7 +184,18 @@
       "releasedAt": "2026-10-12",
       "inputCost": 4,
       "outputCost": 20,
-      "score": 68.1,
+      "score": 68.5,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "claude-fable-5",
+      "name": "Claude Fable 5",
+      "vendor": "Anthropic",
+      "releasedAt": "2026-06-09",
+      "inputCost": 10,
+      "outputCost": 50,
+      "score": 68.5,
       "source": "freeegg",
       "localEdit": false
     },
@@ -195,7 +206,7 @@
       "releasedAt": "2026-10-23",
       "inputCost": 0.253,
       "outputCost": 8.8,
-      "score": 68,
+      "score": 68.1,
       "source": "freeegg",
       "localEdit": false
     },
@@ -206,7 +217,7 @@
       "releasedAt": "2026-07-09",
       "inputCost": 5,
       "outputCost": 30,
-      "score": 67.2,
+      "score": 67.4,
       "source": "freeegg",
       "localEdit": false
     },
@@ -215,9 +226,9 @@
       "name": "Hy4",
       "vendor": "Tencent",
       "releasedAt": "2026-11-04",
-      "inputCost": 0.417,
-      "outputCost": 1.2505,
-      "score": 67,
+      "inputCost": 0.834,
+      "outputCost": 2.501,
+      "score": 67.1,
       "source": "freeegg",
       "localEdit": false
     },
@@ -250,7 +261,7 @@
       "releasedAt": "2026-11-09",
       "inputCost": 0.1,
       "outputCost": 0.5,
-      "score": 65.5,
+      "score": 65.6,
       "source": "freeegg",
       "localEdit": false
     },
@@ -261,7 +272,7 @@
       "releasedAt": "2026-12-01",
       "inputCost": 1,
       "outputCost": 3,
-      "score": 65,
+      "score": 64.9,
       "source": "freeegg",
       "localEdit": false
     },
@@ -272,7 +283,7 @@
       "releasedAt": "2026-09-02",
       "inputCost": 1.25,
       "outputCost": 4.25,
-      "score": 64.3,
+      "score": 64.1,
       "source": "freeegg",
       "localEdit": false
     },
@@ -294,7 +305,7 @@
       "releasedAt": "2026-08-18",
       "inputCost": 0.0697,
       "outputCost": 1.4,
-      "score": 63.8,
+      "score": 63.9,
       "source": "freeegg",
       "localEdit": false
     },
@@ -305,7 +316,18 @@
       "releasedAt": "2026-09-02",
       "inputCost": 0.825,
       "outputCost": 4.125,
-      "score": 63.7,
+      "score": 63.6,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "gpt-5-5",
+      "name": "GPT-5.5",
+      "vendor": "OpenAI",
+      "releasedAt": "2026-04-23",
+      "inputCost": 5,
+      "outputCost": 30,
+      "score": 63.5,
       "source": "freeegg",
       "localEdit": false
     },
@@ -361,17 +383,6 @@
       "inputCost": 5,
       "outputCost": 25,
       "score": 63.2,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "gpt-5-5",
-      "name": "GPT-5.5",
-      "vendor": "OpenAI",
-      "releasedAt": "2026-04-23",
-      "inputCost": 5,
-      "outputCost": 30,
-      "score": 63.3,
       "source": "freeegg",
       "localEdit": false
     },
