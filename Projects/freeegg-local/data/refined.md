@@ -1,7 +1,7 @@
 # 赛博鸡蛋 · 云端采集加工清单
 
 - 数据源：freeegg.top（2026-11-24），云端 Worker 定时采集
-- 生成时间：2026-12-05T08:15:06.143Z
+- 生成时间：2026-12-05T20:48:24.132Z
 - 集合：eggs · 共 103 条 · 未过期 56 条 · 已过期 47 条
 
 ## 一、概览
@@ -22,9 +22,9 @@
 | 2 | TRAE 每日签到领 100 积分 | TRAE | 积分/点数 | 88 | 长期 | - | 每日签到领 100 积分，月最高 3100，新人送 1500 | https://www.trae.cn/ |
 | 3 | 豆包电脑版签到领 200 额度 | 字节跳动 | 积分/点数 | 85 | 限时 | - | 电脑版签到领 200 额度，任务每项 100 | https://www.doubao.com/pc/agent-explore |
 | 4 | Qoder 免费用 Qwen3.8-Flash | 阿里云 Qoder | 积分/点数 | 82 | 长期 | - | Flash 每日免费额度，官方未设截止 | https://qoder.cn/activities?referral_code=40lCR97yJ2EwoNKavQ5pOCF4pOZjXtxe |
-| 5 | 超算互联网 送 1 亿 + 算力 | 超算互联网 | Token 额度 | 80 | 限时 | 27 天 | 注册领 1 亿 Token，链接加送算力礼包 | https://www.scnet.cn/sso/register?service=https%3A%2F%2Fwww.scnet.cn%2Fac%2Fapi%2Fauth%2FloginSsoRedirect.action%3ForiginalUrl%3Dhttps%253A%252F%252Fwww.scnet.cn%252Fhome%252Fsubject%252Ftjg%252Findex.html%253Fshow%253Dtrue%2526inviterId%253D11364989896%2526marketActivityId%253DGy0KImwg |
+| 5 | 超算互联网 送 1 亿 + 算力 | 超算互联网 | Token 额度 | 80 | 限时 | 26 天 | 注册领 1 亿 Token，链接加送算力礼包 | https://www.scnet.cn/sso/register?service=https%3A%2F%2Fwww.scnet.cn%2Fac%2Fapi%2Fauth%2FloginSsoRedirect.action%3ForiginalUrl%3Dhttps%253A%252F%252Fwww.scnet.cn%252Fhome%252Fsubject%252Ftjg%252Findex.html%253Fshow%253Dtrue%2526inviterId%253D11364989896%2526marketActivityId%253DGy0KImwg |
 | 6 | 商汤小浣熊每日免费 300 积分 | 商汤小浣熊 | 积分/点数 | 77 | 长期 | - | 每日 300 积分，新人任务最高 12000 | https://xiaohuanxiong.com/events/refer?code=f5f93577a264434f9b49fb5ea90c4d80&utm_source=friend_invitation_action |
-| 7 | 云工开物学生 300 元代金券 | 阿里云 | 积分/点数 | 76 | 限时 | 117 天 | 学生认证每 12 个月领 300 元，可抵云服务器与大模型服务 | https://university.aliyun.com/buycenter/ |
+| 7 | 云工开物学生 300 元代金券 | 阿里云 | 积分/点数 | 76 | 限时 | 116 天 | 学生认证每 12 个月领 300 元，可抵云服务器与大模型服务 | https://university.aliyun.com/buycenter/ |
 | 8 | 讯飞 Loomy 每日送 5000 积分 | 讯飞 Loomy | 积分/点数 | 76 | 长期 | - | 注册送 5000，新手任务拿满 15000，每日再送 5000 | https://loomy.xunfei.cn/download |
 | 9 | OpenCode 内置免费模型 | OpenCode | API 免费档 | 76 | 长期 | - | 内置免费模型，免登录、免绑卡、免 Key | https://opencode.ai/zh |
 | 10 | Today 注册送 3 亿 Tokens + 3 个月 Pro | Today AI | Token 额度 | 75 | 长期 | - | 注册送 3 亿 Tokens + 3 个月 Pro，基础版免费 | https://todayai.cn/login?utm_source=invitation&utm_id=ZIc2vGX1mdyA |
@@ -39,14 +39,14 @@
 | 19 | Atria API 注册送墨点可抵模型调用 | 上海AI实验室 | API 免费档 | 72 | 限时 | - | 每周 5 万墨点，每 5 小时再送 1 万 | https://discovery.intern-ai.org.cn/token-plan/home?tabIndex=0 |
 | 20 | MiniMax Code 周签 4000 积分 | MiniMax | 积分/点数 | 71 | 长期 | - | 每日签到 400 积分，第 4、7 天各 1000 | https://agent.minimaxi.com/download |
 | 21 | 秒悟每天登录领 2000 积分 | 秒悟 Meoo | 积分/点数 | 70 | 长期 | - | 每日首次登录送 2000 积分，新人首月再送 5000 | https://meoo.com/ |
-| 22 | 华为云码道每日签到领积分 | 华为云 | 积分/点数 | 70 | 限时 | 27 天 | 体验版每日 100 分，新用户注册送 4000 积分 | https://devcloud.cn-north-4.huaweicloud.com/chat?source=dmzntgwlb&sourcead=dmzntgwlb1&invitecode=INV-WEK3nw2gEbOMA9i8SsoVbOp85EsyUhe5KiJHSanbF9wLgMQbqa9a0c0dcKpuJ1DA2-5s6yb9DwRuaqveaUc-BGdCRGHh4H-yQD25Uw9ToWj8zC1vMXq8chgByu5jIWOTRFUTKuyTXEqVbYk |
+| 22 | 华为云码道每日签到领积分 | 华为云 | 积分/点数 | 70 | 限时 | 26 天 | 体验版每日 100 分，新用户注册送 4000 积分 | https://devcloud.cn-north-4.huaweicloud.com/chat?source=dmzntgwlb&sourcead=dmzntgwlb1&invitecode=INV-WEK3nw2gEbOMA9i8SsoVbOp85EsyUhe5KiJHSanbF9wLgMQbqa9a0c0dcKpuJ1DA2-5s6yb9DwRuaqveaUc-BGdCRGHh4H-yQD25Uw9ToWj8zC1vMXq8chgByu5jIWOTRFUTKuyTXEqVbYk |
 | 23 | 魔搭魔粒免费调旗舰模型 | 魔搭 ModelScope | API 免费档 | 70 | 长期 | - | 每日登录领魔粒，白嫖 DeepSeek 等旗舰 API | https://modelscope.cn/register?inviteCode=herbqiao2005&invitorName=herbqiao |
-| 24 | 腾讯云 TokenHub 新人免费体验包 | 腾讯云 TokenHub | Token 额度 | 70 | 限时 | 27 天 | 语言与多模态理解模型各 100 万 Tokens（1 年） | https://cloud.tencent.com/product/tokenhub |
-| 25 | 移动 MobileClaw 最高送 1 亿 Token | 中国移动 | Token 额度 | 69 | 限时 | 27 天 | 实名当天可领 3600 万，最高 1 亿 Token | https://ecloud.10086.cn/mobilecloud/act/2026-double11 |
+| 24 | 腾讯云 TokenHub 新人免费体验包 | 腾讯云 TokenHub | Token 额度 | 70 | 限时 | 26 天 | 语言与多模态理解模型各 100 万 Tokens（1 年） | https://cloud.tencent.com/product/tokenhub |
+| 25 | 移动 MobileClaw 最高送 1 亿 Token | 中国移动 | Token 额度 | 69 | 限时 | 26 天 | 实名当天可领 3600 万，最高 1 亿 Token | https://ecloud.10086.cn/mobilecloud/act/2026-double11 |
 | 26 | ZCode 邀请好友领 1 亿 Token | 智谱 | Token 额度 | 68 | 限时 | - | 受邀完成三步新手任务，领 1 亿 Flash Token | https://zcode.z.ai/invite/S6CEA5NN |
 | 27 | Cline 免费模型池 | Cline | API 免费档 | 68 | 长期 | - | 免 Key 免绑卡，免费池剩 5 款 | https://cline.bot/ |
 | 28 | 讯飞 AStudio 每日领 100 积分 | 讯飞 AStudio | 积分/点数 | 66 | 长期 | - | 体验版每日 100 积分，新人再送 1000 | https://agent.xfyun.cn/studio-download |
-| 29 | WorkBuddy 国际版 DeepSeek V4.1 Flash 限免 | WorkBuddy | 积分/点数 | 65 | 限时 | 10 天 | 12-01～14 限时免费，客户端内使用 | https://workbuddy.ai/invite?code=PWQ6EUP2 |
+| 29 | WorkBuddy 国际版 DeepSeek V4.1 Flash 限免 | WorkBuddy | 积分/点数 | 65 | 限时 | 9 天 | 12-01～14 限时免费，客户端内使用 | https://workbuddy.ai/invite?code=PWQ6EUP2 |
 | 30 | 白鹿 AI 注册送 8000 Credits 与 3.1 亿 Tokens | 白鹿 AI | API 免费档 | 65 | 长期 | - | 注册送 8000 Credits 与 3.1 亿 Tokens | https://bailucode.com/auth/register?invite=INV-RF28-WZB3-JJF2 |
 | 31 | 云知声 U Plan 每周 2500 积分 | 云知声 | 积分/点数 | 65 | 长期 | - | 每周 2500 积分，含 ASR 8 小时、TTS 4 万字 | https://maas.unisound.com/token-plan |
 | 32 | AMD TokenFactory 免费 API | AMD | API 免费档 | 65 | 长期 | - | 注册领 Key，免费池常驻多款模型 | https://developer.amd.com.cn/radeon/tokenfactory |
