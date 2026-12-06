@@ -1627,6 +1627,27 @@
       "localEdit": false
     },
     {
+      "id": "teleai-xing41-10b-202612",
+      "title": "天翼 AI 领 10 亿 Token",
+      "vendor": "天翼 AI 开放平台",
+      "category": "token",
+      "score": 68,
+      "tags": {
+        "duration": "limited",
+        "region": "cn"
+      },
+      "expired": false,
+      "expiryDate": "2026-12-15T23:59:59+08:00",
+      "summary": "10 亿 Token 限时领，12 月 15 日截止",
+      "content": "天翼 AI 开放平台随 Xing4.1-Preview 上线推出限时领券，0 元换原价 999 元的 10 亿 Token 资源包。\n\n- 额度：**10 亿 Token**，仅限 Xing4.1-Preview 调用\n- 适用模型：285B 稀疏 MoE，17B 激活，原生 1M 上下文\n- 领取期限：**2026-11-27 至 12-15**，每账号限领一次\n- 时效：领券后 **10 天内**核销，逾期券作废\n\n领取步骤：\n\n1. 打开 [活动页](https://console.teleai.com.cn/model-service-web/coupon) 登录\n2. 领取「Xing4.1-Preview 10 亿 Token 抵扣券」\n3. 到订单页用券 0 元开通资源包，核销后额度到账\n\n**注意**：券需在 12 月 15 日前领取、领后 10 天内核销；额度只能调 Xing4.1-Preview，核销前留意关闭后付费，避免超额扣费。",
+      "images": [],
+      "link": "https://console.teleai.com.cn/model-service-web/coupon",
+      "publishedAt": "2026-12-06",
+      "updatedAt": "2026-12-06",
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
       "id": "scnet-maas-10m-202611",
       "title": "超算互联网新用户领 1000 万",
       "vendor": "超算互联网",
