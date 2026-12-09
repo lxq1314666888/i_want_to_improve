@@ -1,7 +1,7 @@
 # 赛博鸡蛋 · 云端采集加工清单
 
 - 数据源：freeegg.top（2026-12-08），云端 Worker 定时采集
-- 生成时间：2026-12-08T18:56:35.407Z
+- 生成时间：2026-12-09T11:52:14.438Z
 - 集合：eggs · 共 104 条 · 未过期 57 条 · 已过期 47 条
 
 ## 一、概览
@@ -22,7 +22,7 @@
 | 2 | TRAE 每日签到领 100 积分 | TRAE | 积分/点数 | 88 | 长期 | - | 每日签到领 100 积分，月最高 3100，新人送 1500 | https://www.trae.cn/ |
 | 3 | 豆包电脑版签到领 200 额度 | 字节跳动 | 积分/点数 | 85 | 限时 | - | 电脑版签到领 200 额度，任务每项 100 | https://www.doubao.com/pc/agent-explore |
 | 4 | Qoder 免费用 Qwen3.8-Flash | 阿里云 Qoder | 积分/点数 | 82 | 长期 | - | Flash 每日免费额度，官方未设截止 | https://qoder.cn/activities?referral_code=40lCR97yJ2EwoNKavQ5pOCF4pOZjXtxe |
-| 5 | 超算互联网 送 1 亿 + 算力 | 超算互联网 | Token 额度 | 80 | 限时 | 23 天 | 注册领 1 亿 Token，链接加送算力礼包 | https://www.scnet.cn/sso/register?service=https%3A%2F%2Fwww.scnet.cn%2Fac%2Fapi%2Fauth%2FloginSsoRedirect.action%3ForiginalUrl%3Dhttps%253A%252F%252Fwww.scnet.cn%252Fhome%252Fsubject%252Ftjg%252Findex.html%253Fshow%253Dtrue%2526inviterId%253D11364989896%2526marketActivityId%253DGy0KImwg |
+| 5 | 超算互联网 新用户领 1 亿 + 每日 3000 万 | 超算互联网 | Token 额度 | 80 | 限时 | 23 天 | 新用户领 1 亿，每日再领 3000 万 | https://www.scnet.cn/sso/register?service=https%3A%2F%2Fwww.scnet.cn%2Fac%2Fapi%2Fauth%2FloginSsoRedirect.action%3ForiginalUrl%3Dhttps%253A%252F%252Fwww.scnet.cn%252Fhome%252Fsubject%252Ftjg%252Findex.html%253Fshow%253Dtrue%2526inviterId%253D11364989896%2526marketActivityId%253DGy0KImwg |
 | 6 | 商汤小浣熊每日免费 300 积分 | 商汤小浣熊 | 积分/点数 | 77 | 长期 | - | 每日 300 积分改为手动领，逾期作废 | https://xiaohuanxiong.com/ |
 | 7 | 云工开物学生 300 元代金券 | 阿里云 | 积分/点数 | 76 | 限时 | 113 天 | 学生认证每 12 个月领 300 元，可抵云服务器与大模型服务 | https://university.aliyun.com/buycenter/ |
 | 8 | 讯飞 Loomy 每日送 5000 积分 | 讯飞 Loomy | 积分/点数 | 76 | 长期 | - | 注册送 5000，新手任务拿满 15000，每日再送 5000 | https://loomy.xunfei.cn/download |
