@@ -1,6 +1,27 @@
 {
-  "version": "2026-12-08",
+  "version": "2026-12-09",
   "eggs": [
+    {
+      "id": "cmcc-moma-25m-free-202611",
+      "title": "移动云 MoMA 新用户 2500 万 Tokens",
+      "vendor": "移动云",
+      "category": "token",
+      "score": 69,
+      "tags": {
+        "duration": "limited",
+        "region": "cn"
+      },
+      "expired": false,
+      "expiryDate": "2026-12-31T23:59:59+08:00",
+      "summary": "2500 万 Tokens 免费体验，30 天有效",
+      "content": "移动云 MoMA 模型服务平台给新用户发 2500 万 tokens 免费额度，覆盖部分自营模型，接 API 也能用。\n\n- 额度：**2500 万 tokens**，确认后 **30 天**有效\n- 范围：**部分自营模型**，合作/机密模型不可用\n- 限流：**3000 tokens/min**，约每分钟 4500 汉字\n- 门槛：未领过的新老用户，同一身份信息限领一次\n- 截止：**12 月 31 日**\n\n领取步骤：\n\n1. 登录移动云，进「人工智能」-「MoMA 模型服务平台」\n2. 进「模型广场」，点右上角「新用户 2500wTokens 免费体验」\n3. 在线体验，或点「API 调用」拿 Key 接进自己工具\n\n**注意**：免费额度**优先消耗**，用完后未订购模型会**自动暂停**，不会扣现金；用量到 70%/80%/90% 有短信提醒。细则见[官方文档](https://ecloud.10086.cn/op-help-center/doc/article/92837)。",
+      "images": [],
+      "link": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
+      "publishedAt": "2026-12-09",
+      "updatedAt": "2026-12-09",
+      "source": "freeegg",
+      "localEdit": false
+    },
     {
       "id": "workbuddy-intl-deepseek-v41-flash-202612",
       "title": "WorkBuddy 国际版 DeepSeek V4.1 Flash 限免",
@@ -510,27 +531,6 @@
       "localEdit": false
     },
     {
-      "id": "apigoto-realname-plus-202611",
-      "title": "APIGOTO 实名送 1 个月 PLUS",
-      "vendor": "APIGOTO",
-      "category": "credits",
-      "score": 62,
-      "tags": {
-        "duration": "limited",
-        "region": "cn"
-      },
-      "expired": true,
-      "expiryDate": null,
-      "summary": "活动已取消，实名不再送会员",
-      "content": "APIGOTO 是统一的 LLM API 网关，桌面端叫 RouterCode。原「实名认证送一个月 PLUS」活动已于 2026 年 11 月 1 日公告取消，完成实名不再赠送会员。\n\n- 活动期：至 2026 年 11 月 1 日，官方当天发公告叫停\n- 已领用户：不受影响，按原额度和有效期用到期满\n- 现行 PLUS：月付 **29.9 元**，总额度 5000 万 TCredits\n- 另调整：国产模型订阅计算比例统一上调至 **125%**\n- 限制：**不含 Claude**，所有订阅套餐均不支持\n\n当时领取步骤（已失效）：\n\n1. 注册账号并完成实名认证\n2. 实名通过后在订阅页领一个月 PLUS\n\n**注意**：活动已结束，不再有免费会员；平台未公示经营主体，备案信息存疑，付费前请自行评估风险。",
-      "images": [],
-      "link": "https://www.apigoto.com/",
-      "publishedAt": "2026-11-01",
-      "updatedAt": "2026-11-01",
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
       "id": "minimax-code-checkin-202610",
       "title": "MiniMax Code 周签 4000 积分",
       "vendor": "MiniMax",
@@ -657,27 +657,6 @@
       "localEdit": false
     },
     {
-      "id": "zcode-flash-300m-daily-202610",
-      "title": "ZCode 每日送 3 亿 Token",
-      "vendor": "智谱",
-      "category": "token",
-      "score": 92,
-      "tags": {
-        "duration": "limited",
-        "region": "cn"
-      },
-      "expired": true,
-      "expiryDate": null,
-      "summary": "每天可领 3 亿 Token，只在 23 点后能用",
-      "content": "ZCode 把周末限时福利改成每日发放：每人每天 3 亿 GLM-5.3-Flash Token，天天可领，官方未公布截止日。\n\n- 额度：**3 亿 Token/天**，次日 09:00 清零、不累积\n- 领取：每天 19:00 起，客户端内点卡片领当日份额\n- 可用：当晚 23:00 ～ 次日 09:00，共 10 小时\n- 范围：仅客户端内，切 Global Building 选 Flash\n\n领取步骤：\n\n1. 更新 [ZCode 客户端](https://zcode.z.ai/cn)到最新版，低于 3.10 无入口\n2. 每天 19:00 后登录，点左下角活动卡片领取\n3. 模型设置切到 Global Building，选 GLM-5.3-Flash\n\n**注意**：领完要等 23:00 才生效，白天调用仍扣套餐额度；额度只在当夜有效、不结转；不能导出成 API Key；截止日未公布，以客户端实显为准。",
-      "images": [],
-      "link": "https://zcode.z.ai/cn",
-      "publishedAt": "2026-10-28",
-      "updatedAt": "2026-10-31",
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
       "id": "huaweicloud-codearts-checkin-202610",
       "title": "华为云码道每日签到领积分",
       "vendor": "华为云",
@@ -758,71 +737,6 @@
       "link": "https://www.qiniu.com/ai/free-models/conatus-2026",
       "publishedAt": "2026-10-25",
       "updatedAt": "2026-10-25",
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "autoclaw-weekly-100m-202610",
-      "title": "AutoClaw 登录领 1 亿 Token",
-      "vendor": "智谱",
-      "category": "token",
-      "score": 69,
-      "tags": {
-        "duration": "limited",
-        "region": "cn"
-      },
-      "expired": true,
-      "startsAt": "2026-10-26T00:00:00+08:00",
-      "preview": true,
-      "expiryDate": "2026-11-01T23:59:59+08:00",
-      "summary": "10 月 26 日起登录领 1 亿 Token，限领一次",
-      "content": "AutoClaw 新一周福利：10 月 26 日（周一）00:00 至 11 月 1 日（周日）23:59，登录即领 1 亿 Token。\n\n- 额度：**1 亿 Token**（官方口径相当于 10,000 积分）\n- 门槛：活动期间登录即可，每账号限领一次\n- 时效：越早领取，可用时间越充足\n\n领取步骤：\n\n1. 打开 [AutoClaw 官网](https://autoclaw.zhipuai.cn/)下载桌面端并登录\n2. 26 日 00:00 后登录客户端，在活动入口领取\n3. 额度到账后直接派任务使用\n\n**注意**：奖励 11 月 1 日 23:59 统一失效，不结转；活动 26 日才开领，当前登录无效；领取入口位置以客户端实显为准，细则见[官方公告](https://autoclaw.zhipuai.cn/blog/news/M10W4/)。",
-      "images": [],
-      "link": "https://autoclaw.zhipuai.cn/blog/news/M10W4/",
-      "publishedAt": "2026-10-23",
-      "updatedAt": "2026-10-23",
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "sensetime-raccoon-ds1017-free-202610",
-      "title": "小浣熊 DeepSeek-1017 限免",
-      "vendor": "商汤小浣熊",
-      "category": "credits",
-      "score": 78,
-      "tags": {
-        "duration": "limited",
-        "region": "cn"
-      },
-      "expired": true,
-      "expiryDate": "2026-10-31T23:59:59+08:00",
-      "summary": "DeepSeek-1017 限免，0× 不扣积分",
-      "content": "商汤小浣熊桌面端 v1.1.0 新增 DeepSeek-V4.1-Flash-1017，同步开了限时免费档：倍率 0×，跑任务不扣积分。\n\n- 限时：**至 10 月 31 日**（11 月 1 日 0 点截止）\n- 计费：倍率 **0×**，调用不消耗积分\n- 模型：DeepSeek-V4.1-Flash-1017\n- 门槛：需升级桌面端到 v1.1.0\n- 其他：DeepSeek V4.1 Flash 仍为 0.25 倍\n\n领取步骤：\n\n1. 下载并升级[小浣熊桌面端](https://xiaohuanxiong.com/)至 v1.1.0\n2. 新建任务，在模型选择器选 DeepSeek-V4.1-Flash-1017\n3. 面板显示「限免中」，跑完在用量处核对未扣积分\n\n**注意**：0× 只覆盖该型号，换其他模型照常扣积分；到期按届时倍率计费，个人版每日积分规则不受影响。",
-      "images": [],
-      "link": "https://xiaohuanxiong.com/",
-      "publishedAt": "2026-10-21",
-      "updatedAt": "2026-10-21",
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "qoder-deepseek-flash-free-202610",
-      "title": "Qoder DeepSeek-Flash 限免",
-      "vendor": "阿里云 Qoder",
-      "category": "credits",
-      "score": 89,
-      "tags": {
-        "duration": "limited",
-        "region": "cn"
-      },
-      "expired": true,
-      "expiryDate": "2026-11-01T00:00:00+08:00",
-      "summary": "限免已结束，现按峰谷系数计费",
-      "content": "Qoder CN 个人版限时免费用 DeepSeek-Flash：模型选择器里选它，消耗倍率显示 0×，调用不扣 Credits。\n\n- 限时：**至 11 月 1 日 00:00（UTC+8）**\n- 模型：DeepSeek-V4.1-Flash-1017，深度求索正式版\n- 计费：倍率 0×，调用不消耗 Credits\n- 范围：Qoder CN 个人版新老用户，企业订阅不适用\n- 门槛：无需领取，0 Credits 账号也能直接跑\n\n使用步骤：\n\n1. 打开 [Qoder 中文站](https://qoder.cn/activities?referral_code=40lCR97yJ2EwoNKavQ5pOCF4pOZjXtxe) 下载桌面端并登录\n2. 在模型选择器里选 **DeepSeek-Flash**，确认倍率显示 0×\n3. 正常对话或跑 Agent 任务，用量面板可核对未扣 Credits\n\n**注意**：限免已于 11 月 1 日 0 点结束，现按峰谷系数计费（用户实测 2026-11）；倍率随客户端版本与账号批次变化，以模型选择器实显为准。",
-      "images": [],
-      "link": "https://qoder.cn/activities?referral_code=40lCR97yJ2EwoNKavQ5pOCF4pOZjXtxe",
-      "publishedAt": "2026-10-20",
-      "updatedAt": "2026-11-01",
       "source": "freeegg",
       "localEdit": false
     },
@@ -911,27 +825,6 @@
       "localEdit": false
     },
     {
-      "id": "volcengine-ark-collab-reward-202610",
-      "title": "火山方舟 协作奖励计划免费领",
-      "vendor": "火山方舟",
-      "category": "token",
-      "score": 75,
-      "tags": {
-        "duration": "longterm",
-        "region": "cn"
-      },
-      "expired": true,
-      "expiryDate": null,
-      "summary": "在列模型已大批退出，现存型号价值有限",
-      "content": "火山方舟（豆包）协作奖励计划，授权数据采集即可免费领 Token 包。\n\n- 冷启动包：首次授权模型接入点即赠免费额度\n- 每日奖励包：按前一日用量**次日等量返还**\n- 上限：**单模型每日最高 500 万 Tokens**\n- 有效期：发放后 **30 天**，到期清零\n\n领取步骤：\n\n1. 打开 [协作奖励计划](https://docs.volcengine.com/docs/ark/collaboration-reward-program?lang=zh)阅读规则\n2. 控制台开通模型并授权数据采集\n3. 「开通管理 → 协作奖励计划」查看奖励包\n\n**注意**：需授权调用数据（输入输出）用于火山引擎模型优化，敏感数据勿用；奖励包仅抵扣后付费推理；同一主体仅限一个账号参与；9/1 与 10/8 各有大批模型退出，当前在列名单以活动页为准（如 Doubao-Seed-Evolving）。",
-      "images": [],
-      "link": "https://docs.volcengine.com/docs/ark/collaboration-reward-program?lang=zh",
-      "publishedAt": "2026-10-12",
-      "updatedAt": "2026-11-01",
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
       "id": "xfyun-spark-small-models-free-202610",
       "title": "讯飞星火 Spark 小模型免费",
       "vendor": "讯飞星火",
@@ -1012,27 +905,6 @@
       "link": "https://opc.fiime.cn/register?invite=NE7JZHET",
       "publishedAt": "2026-10-05",
       "updatedAt": "2026-10-22",
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "unisound-u2flash-free-202610",
-      "title": "云知声 U2-Flash API 限免调用",
-      "vendor": "云知声",
-      "category": "token",
-      "score": 72,
-      "tags": {
-        "duration": "limited",
-        "region": "cn"
-      },
-      "expired": true,
-      "expiryDate": "2026-10-31T23:59:59+08:00",
-      "summary": "U2-Flash 限免已结束，由 U Plan 接棒",
-      "content": "云知声 Token Hub 平台 U2-Flash 全新上线，活动期 2026.09.30-2026.10.31 限时免费无限量调用，新老用户均可。U2-Flash 主打 Agent/Coding 场景，300B 规模，512K 上下文，OpenAI/Anthropic 双协议兼容。\n\n- 额度：**限免期间调用全免**，输入/输出均 ¥0/百万 Token\n- 限制：RPM 100，TPM 1000 万，最大输出 128K\n\n领取步骤：\n\n1. 打开 [模型页](https://maas.unisound.com/model-hub/u2-flash)\n2. 注册/登录云知声 Token Hub，创建 API Key\n3. 按 OpenAI 兼容端点调用 u2-flash 模型\n\n**注意**：免费期已于 10 月 31 日结束，现由 [U Plan Free 档](https://maas.unisound.com/token-plan) 接棒（每周送积分）；自研新模型，能力待验证，以官方页面为准。",
-      "images": [],
-      "link": "https://maas.unisound.com/model-hub/u2-flash",
-      "publishedAt": "2026-10-04",
-      "updatedAt": "2026-11-01",
       "source": "freeegg",
       "localEdit": false
     },
@@ -1333,27 +1205,6 @@
       "localEdit": false
     },
     {
-      "id": "qiniu-ai-inference-202608",
-      "title": "七牛云 AI 推理注册领 300 万 Token",
-      "vendor": "七牛云",
-      "category": "token",
-      "score": 35,
-      "tags": {
-        "duration": "longterm",
-        "region": "cn"
-      },
-      "expired": true,
-      "expiryDate": "2026-08-31T23:59:59+08:00",
-      "summary": "注册领 300 万 Token，企业认证再领 1200 万",
-      "content": "七牛云 AI 大模型平台注册福利，一个 API Key 调用多家模型。\n\n- 额度：**新用户专享 300 万 Token**\n- 企业认证：再领 1200 万 Token\n- 覆盖 50+ 模型：DeepSeek-V4、Kimi K3\n- 另含 GLM-5.2、MiniMax 等\n\n使用步骤：\n\n1. 打开七牛云 AI 平台注册登录，领取 300 万 Token\n2. 到控制台创建 API Key\n3. 完成企业认证后可再领 1200 万 Token\n\n**注意**：免费额度与模型名单以官方页面为准。",
-      "images": [],
-      "link": "https://s.qiniu.com/NniYJb",
-      "publishedAt": "2026-08-31",
-      "updatedAt": "2026-08-31",
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
       "id": "monkeycode-free-tier-202608",
       "title": "MonkeyCode 送 5000 积分",
       "vendor": "长亭 MonkeyCode",
@@ -1644,6 +1495,176 @@
       "link": "https://console.teleai.com.cn/model-service-web/coupon",
       "publishedAt": "2026-12-06",
       "updatedAt": "2026-12-06",
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "apigoto-realname-plus-202611",
+      "title": "APIGOTO 实名送 1 个月 PLUS",
+      "vendor": "APIGOTO",
+      "category": "credits",
+      "score": 62,
+      "tags": {
+        "duration": "limited",
+        "region": "cn"
+      },
+      "expired": true,
+      "expiryDate": null,
+      "summary": "活动已取消，实名不再送会员",
+      "content": "APIGOTO 是统一的 LLM API 网关，桌面端叫 RouterCode。原「实名认证送一个月 PLUS」活动已于 2026 年 11 月 1 日公告取消，完成实名不再赠送会员。\n\n- 活动期：至 2026 年 11 月 1 日，官方当天发公告叫停\n- 已领用户：不受影响，按原额度和有效期用到期满\n- 现行 PLUS：月付 **29.9 元**，总额度 5000 万 TCredits\n- 另调整：国产模型订阅计算比例统一上调至 **125%**\n- 限制：**不含 Claude**，所有订阅套餐均不支持\n\n当时领取步骤（已失效）：\n\n1. 注册账号并完成实名认证\n2. 实名通过后在订阅页领一个月 PLUS\n\n**注意**：活动已结束，不再有免费会员；平台未公示经营主体，备案信息存疑，付费前请自行评估风险。",
+      "images": [],
+      "link": "https://www.apigoto.com/",
+      "publishedAt": "2026-11-01",
+      "updatedAt": "2026-11-01",
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "zcode-flash-300m-daily-202610",
+      "title": "ZCode 每日送 3 亿 Token",
+      "vendor": "智谱",
+      "category": "token",
+      "score": 92,
+      "tags": {
+        "duration": "limited",
+        "region": "cn"
+      },
+      "expired": true,
+      "expiryDate": null,
+      "summary": "每天可领 3 亿 Token，只在 23 点后能用",
+      "content": "ZCode 把周末限时福利改成每日发放：每人每天 3 亿 GLM-5.3-Flash Token，天天可领，官方未公布截止日。\n\n- 额度：**3 亿 Token/天**，次日 09:00 清零、不累积\n- 领取：每天 19:00 起，客户端内点卡片领当日份额\n- 可用：当晚 23:00 ～ 次日 09:00，共 10 小时\n- 范围：仅客户端内，切 Global Building 选 Flash\n\n领取步骤：\n\n1. 更新 [ZCode 客户端](https://zcode.z.ai/cn)到最新版，低于 3.10 无入口\n2. 每天 19:00 后登录，点左下角活动卡片领取\n3. 模型设置切到 Global Building，选 GLM-5.3-Flash\n\n**注意**：领完要等 23:00 才生效，白天调用仍扣套餐额度；额度只在当夜有效、不结转；不能导出成 API Key；截止日未公布，以客户端实显为准。",
+      "images": [],
+      "link": "https://zcode.z.ai/cn",
+      "publishedAt": "2026-10-28",
+      "updatedAt": "2026-10-31",
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "autoclaw-weekly-100m-202610",
+      "title": "AutoClaw 登录领 1 亿 Token",
+      "vendor": "智谱",
+      "category": "token",
+      "score": 69,
+      "tags": {
+        "duration": "limited",
+        "region": "cn"
+      },
+      "expired": true,
+      "startsAt": "2026-10-26T00:00:00+08:00",
+      "preview": true,
+      "expiryDate": "2026-11-01T23:59:59+08:00",
+      "summary": "10 月 26 日起登录领 1 亿 Token，限领一次",
+      "content": "AutoClaw 新一周福利：10 月 26 日（周一）00:00 至 11 月 1 日（周日）23:59，登录即领 1 亿 Token。\n\n- 额度：**1 亿 Token**（官方口径相当于 10,000 积分）\n- 门槛：活动期间登录即可，每账号限领一次\n- 时效：越早领取，可用时间越充足\n\n领取步骤：\n\n1. 打开 [AutoClaw 官网](https://autoclaw.zhipuai.cn/)下载桌面端并登录\n2. 26 日 00:00 后登录客户端，在活动入口领取\n3. 额度到账后直接派任务使用\n\n**注意**：奖励 11 月 1 日 23:59 统一失效，不结转；活动 26 日才开领，当前登录无效；领取入口位置以客户端实显为准，细则见[官方公告](https://autoclaw.zhipuai.cn/blog/news/M10W4/)。",
+      "images": [],
+      "link": "https://autoclaw.zhipuai.cn/blog/news/M10W4/",
+      "publishedAt": "2026-10-23",
+      "updatedAt": "2026-10-23",
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "sensetime-raccoon-ds1017-free-202610",
+      "title": "小浣熊 DeepSeek-1017 限免",
+      "vendor": "商汤小浣熊",
+      "category": "credits",
+      "score": 78,
+      "tags": {
+        "duration": "limited",
+        "region": "cn"
+      },
+      "expired": true,
+      "expiryDate": "2026-10-31T23:59:59+08:00",
+      "summary": "DeepSeek-1017 限免，0× 不扣积分",
+      "content": "商汤小浣熊桌面端 v1.1.0 新增 DeepSeek-V4.1-Flash-1017，同步开了限时免费档：倍率 0×，跑任务不扣积分。\n\n- 限时：**至 10 月 31 日**（11 月 1 日 0 点截止）\n- 计费：倍率 **0×**，调用不消耗积分\n- 模型：DeepSeek-V4.1-Flash-1017\n- 门槛：需升级桌面端到 v1.1.0\n- 其他：DeepSeek V4.1 Flash 仍为 0.25 倍\n\n领取步骤：\n\n1. 下载并升级[小浣熊桌面端](https://xiaohuanxiong.com/)至 v1.1.0\n2. 新建任务，在模型选择器选 DeepSeek-V4.1-Flash-1017\n3. 面板显示「限免中」，跑完在用量处核对未扣积分\n\n**注意**：0× 只覆盖该型号，换其他模型照常扣积分；到期按届时倍率计费，个人版每日积分规则不受影响。",
+      "images": [],
+      "link": "https://xiaohuanxiong.com/",
+      "publishedAt": "2026-10-21",
+      "updatedAt": "2026-10-21",
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "qoder-deepseek-flash-free-202610",
+      "title": "Qoder DeepSeek-Flash 限免",
+      "vendor": "阿里云 Qoder",
+      "category": "credits",
+      "score": 89,
+      "tags": {
+        "duration": "limited",
+        "region": "cn"
+      },
+      "expired": true,
+      "expiryDate": "2026-11-01T00:00:00+08:00",
+      "summary": "限免已结束，现按峰谷系数计费",
+      "content": "Qoder CN 个人版限时免费用 DeepSeek-Flash：模型选择器里选它，消耗倍率显示 0×，调用不扣 Credits。\n\n- 限时：**至 11 月 1 日 00:00（UTC+8）**\n- 模型：DeepSeek-V4.1-Flash-1017，深度求索正式版\n- 计费：倍率 0×，调用不消耗 Credits\n- 范围：Qoder CN 个人版新老用户，企业订阅不适用\n- 门槛：无需领取，0 Credits 账号也能直接跑\n\n使用步骤：\n\n1. 打开 [Qoder 中文站](https://qoder.cn/activities?referral_code=40lCR97yJ2EwoNKavQ5pOCF4pOZjXtxe) 下载桌面端并登录\n2. 在模型选择器里选 **DeepSeek-Flash**，确认倍率显示 0×\n3. 正常对话或跑 Agent 任务，用量面板可核对未扣 Credits\n\n**注意**：限免已于 11 月 1 日 0 点结束，现按峰谷系数计费（用户实测 2026-11）；倍率随客户端版本与账号批次变化，以模型选择器实显为准。",
+      "images": [],
+      "link": "https://qoder.cn/activities?referral_code=40lCR97yJ2EwoNKavQ5pOCF4pOZjXtxe",
+      "publishedAt": "2026-10-20",
+      "updatedAt": "2026-11-01",
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "volcengine-ark-collab-reward-202610",
+      "title": "火山方舟 协作奖励计划免费领",
+      "vendor": "火山方舟",
+      "category": "token",
+      "score": 75,
+      "tags": {
+        "duration": "longterm",
+        "region": "cn"
+      },
+      "expired": true,
+      "expiryDate": null,
+      "summary": "在列模型已大批退出，现存型号价值有限",
+      "content": "火山方舟（豆包）协作奖励计划，授权数据采集即可免费领 Token 包。\n\n- 冷启动包：首次授权模型接入点即赠免费额度\n- 每日奖励包：按前一日用量**次日等量返还**\n- 上限：**单模型每日最高 500 万 Tokens**\n- 有效期：发放后 **30 天**，到期清零\n\n领取步骤：\n\n1. 打开 [协作奖励计划](https://docs.volcengine.com/docs/ark/collaboration-reward-program?lang=zh)阅读规则\n2. 控制台开通模型并授权数据采集\n3. 「开通管理 → 协作奖励计划」查看奖励包\n\n**注意**：需授权调用数据（输入输出）用于火山引擎模型优化，敏感数据勿用；奖励包仅抵扣后付费推理；同一主体仅限一个账号参与；9/1 与 10/8 各有大批模型退出，当前在列名单以活动页为准（如 Doubao-Seed-Evolving）。",
+      "images": [],
+      "link": "https://docs.volcengine.com/docs/ark/collaboration-reward-program?lang=zh",
+      "publishedAt": "2026-10-12",
+      "updatedAt": "2026-11-01",
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "unisound-u2flash-free-202610",
+      "title": "云知声 U2-Flash API 限免调用",
+      "vendor": "云知声",
+      "category": "token",
+      "score": 72,
+      "tags": {
+        "duration": "limited",
+        "region": "cn"
+      },
+      "expired": true,
+      "expiryDate": "2026-10-31T23:59:59+08:00",
+      "summary": "U2-Flash 限免已结束，由 U Plan 接棒",
+      "content": "云知声 Token Hub 平台 U2-Flash 全新上线，活动期 2026.09.30-2026.10.31 限时免费无限量调用，新老用户均可。U2-Flash 主打 Agent/Coding 场景，300B 规模，512K 上下文，OpenAI/Anthropic 双协议兼容。\n\n- 额度：**限免期间调用全免**，输入/输出均 ¥0/百万 Token\n- 限制：RPM 100，TPM 1000 万，最大输出 128K\n\n领取步骤：\n\n1. 打开 [模型页](https://maas.unisound.com/model-hub/u2-flash)\n2. 注册/登录云知声 Token Hub，创建 API Key\n3. 按 OpenAI 兼容端点调用 u2-flash 模型\n\n**注意**：免费期已于 10 月 31 日结束，现由 [U Plan Free 档](https://maas.unisound.com/token-plan) 接棒（每周送积分）；自研新模型，能力待验证，以官方页面为准。",
+      "images": [],
+      "link": "https://maas.unisound.com/model-hub/u2-flash",
+      "publishedAt": "2026-10-04",
+      "updatedAt": "2026-11-01",
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "qiniu-ai-inference-202608",
+      "title": "七牛云 AI 推理注册领 300 万 Token",
+      "vendor": "七牛云",
+      "category": "token",
+      "score": 35,
+      "tags": {
+        "duration": "longterm",
+        "region": "cn"
+      },
+      "expired": true,
+      "expiryDate": "2026-08-31T23:59:59+08:00",
+      "summary": "注册领 300 万 Token，企业认证再领 1200 万",
+      "content": "七牛云 AI 大模型平台注册福利，一个 API Key 调用多家模型。\n\n- 额度：**新用户专享 300 万 Token**\n- 企业认证：再领 1200 万 Token\n- 覆盖 50+ 模型：DeepSeek-V4、Kimi K3\n- 另含 GLM-5.2、MiniMax 等\n\n使用步骤：\n\n1. 打开七牛云 AI 平台注册登录，领取 300 万 Token\n2. 到控制台创建 API Key\n3. 完成企业认证后可再领 1200 万 Token\n\n**注意**：免费额度与模型名单以官方页面为准。",
+      "images": [],
+      "link": "https://s.qiniu.com/NniYJb",
+      "publishedAt": "2026-08-31",
+      "updatedAt": "2026-08-31",
       "source": "freeegg",
       "localEdit": false
     },
