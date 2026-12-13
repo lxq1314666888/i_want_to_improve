@@ -1,6 +1,17 @@
 {
-  "version": "2026-12-12",
+  "version": "2026-12-13",
   "models": [
+    {
+      "id": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "releasedAt": "2026-12-11",
+      "inputCost": 8,
+      "outputCost": 40,
+      "score": 80,
+      "source": "freeegg",
+      "localEdit": false
+    },
     {
       "id": "claude-fable-5-2",
       "name": "Claude Fable 5.2",
@@ -8,7 +19,7 @@
       "releasedAt": "2026-11-09",
       "inputCost": 8,
       "outputCost": 40,
-      "score": 79.5,
+      "score": 79.1,
       "source": "freeegg",
       "localEdit": false
     },
@@ -19,7 +30,7 @@
       "releasedAt": "2026-11-18",
       "inputCost": 3,
       "outputCost": 15,
-      "score": 77.3,
+      "score": 77.2,
       "source": "freeegg",
       "localEdit": false
     },
@@ -30,7 +41,7 @@
       "releasedAt": "2026-10-28",
       "inputCost": 4,
       "outputCost": 20,
-      "score": 76,
+      "score": 75.9,
       "source": "freeegg",
       "localEdit": false
     },
@@ -41,7 +52,7 @@
       "releasedAt": "2026-09-17",
       "inputCost": 4,
       "outputCost": 20,
-      "score": 75.7,
+      "score": 75.6,
       "source": "freeegg",
       "localEdit": false
     },
@@ -52,29 +63,7 @@
       "releasedAt": "2026-11-17",
       "inputCost": 8,
       "outputCost": 40,
-      "score": 75,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "gpt-6-astra",
-      "name": "GPT-6 Astra",
-      "vendor": "OpenAI",
-      "releasedAt": "2026-09-03",
-      "inputCost": 10,
-      "outputCost": 50,
-      "score": 74,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "gemini-4-hydrogen",
-      "name": "Gemini 4 Hydrogen",
-      "vendor": "Google",
-      "releasedAt": "2026-11-12",
-      "inputCost": 1.5,
-      "outputCost": 7.5,
-      "score": 73.5,
+      "score": 74.9,
       "source": "freeegg",
       "localEdit": false
     },
@@ -85,6 +74,28 @@
       "releasedAt": "2026-09-28",
       "inputCost": 2,
       "outputCost": 10,
+      "score": 73.6,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "vendor": "Google",
+      "releasedAt": "2026-11-12",
+      "inputCost": 1.5,
+      "outputCost": 7.5,
+      "score": 73.4,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "gpt-6-astra",
+      "name": "GPT-6 Astra",
+      "vendor": "OpenAI",
+      "releasedAt": "2026-09-03",
+      "inputCost": 10,
+      "outputCost": 50,
       "score": 73.4,
       "source": "freeegg",
       "localEdit": false
@@ -96,7 +107,7 @@
       "releasedAt": "2026-11-17",
       "inputCost": 2,
       "outputCost": 10,
-      "score": 73.3,
+      "score": 73.2,
       "source": "freeegg",
       "localEdit": false
     },
@@ -107,7 +118,7 @@
       "releasedAt": "2026-09-01",
       "inputCost": 10,
       "outputCost": 50,
-      "score": 73.3,
+      "score": 73.2,
       "source": "freeegg",
       "localEdit": false
     },
@@ -118,7 +129,7 @@
       "releasedAt": "2026-09-29",
       "inputCost": 2,
       "outputCost": 10,
-      "score": 72.5,
+      "score": 71.9,
       "source": "freeegg",
       "localEdit": false
     },
@@ -129,7 +140,7 @@
       "releasedAt": "2026-09-30",
       "inputCost": 4,
       "outputCost": 20,
-      "score": 71.6,
+      "score": 71.5,
       "source": "freeegg",
       "localEdit": false
     },
@@ -145,24 +156,24 @@
       "localEdit": false
     },
     {
-      "id": "gpt-6-1-terra",
-      "name": "GPT-6.1 Terra",
-      "vendor": "OpenAI",
-      "releasedAt": "2026-10-26",
-      "inputCost": 1,
-      "outputCost": 5,
-      "score": 69.3,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
       "id": "qwen4-max",
       "name": "Qwen4 Max",
       "vendor": "Alibaba",
       "releasedAt": "2026-11-16",
       "inputCost": 1.425,
       "outputCost": 4.275,
-      "score": 69.2,
+      "score": 69.1,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "gpt-6-1-terra",
+      "name": "GPT-6.1 Terra",
+      "vendor": "OpenAI",
+      "releasedAt": "2026-10-26",
+      "inputCost": 1,
+      "outputCost": 5,
+      "score": 68.9,
       "source": "freeegg",
       "localEdit": false
     },
@@ -173,7 +184,7 @@
       "releasedAt": "2026-06-09",
       "inputCost": 10,
       "outputCost": 50,
-      "score": 68.7,
+      "score": 68.9,
       "source": "freeegg",
       "localEdit": false
     },
@@ -189,13 +200,24 @@
       "localEdit": false
     },
     {
+      "id": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "vendor": "Moonshot AI",
+      "releasedAt": "2026-10-23",
+      "inputCost": 0.253,
+      "outputCost": 8.1,
+      "score": 68.5,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
       "id": "muse-wonder",
       "name": "Muse Wonder",
       "vendor": "Meta",
       "releasedAt": "2026-10-12",
       "inputCost": 4,
       "outputCost": 20,
-      "score": 68.4,
+      "score": 68.5,
       "source": "freeegg",
       "localEdit": false
     },
@@ -206,18 +228,7 @@
       "releasedAt": "2026-12-08",
       "inputCost": null,
       "outputCost": null,
-      "score": 68.3,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "kimi-k3-1-pro",
-      "name": "Kimi K3.1 Pro",
-      "vendor": "Moonshot AI",
-      "releasedAt": "2026-10-23",
-      "inputCost": 0.253,
-      "outputCost": 8.1,
-      "score": 68.1,
+      "score": 68.2,
       "source": "freeegg",
       "localEdit": false
     },
@@ -228,7 +239,7 @@
       "releasedAt": "2026-07-09",
       "inputCost": 5.5,
       "outputCost": 33,
-      "score": 67.6,
+      "score": 67.5,
       "source": "freeegg",
       "localEdit": false
     },
@@ -239,7 +250,7 @@
       "releasedAt": "2026-09-22",
       "inputCost": 2,
       "outputCost": 10,
-      "score": 67.3,
+      "score": 67,
       "source": "freeegg",
       "localEdit": false
     },
@@ -255,6 +266,17 @@
       "localEdit": false
     },
     {
+      "id": "deepseek-v4-1-flash-1017",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "vendor": "DeepSeek",
+      "releasedAt": "2026-10-17",
+      "inputCost": 0.15,
+      "outputCost": 0.6,
+      "score": 66.8,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
       "id": "hy4",
       "name": "Hy4",
       "vendor": "Tencent",
@@ -262,17 +284,6 @@
       "inputCost": 0.417,
       "outputCost": 1.2505,
       "score": 66.7,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "deepseek-v4-1-flash-1017",
-      "name": "DeepSeek V4.1 Flash 1017",
-      "vendor": "DeepSeek",
-      "releasedAt": "2026-10-17",
-      "inputCost": 0.045,
-      "outputCost": 0.25,
-      "score": 66.4,
       "source": "freeegg",
       "localEdit": false
     },
@@ -288,6 +299,17 @@
       "localEdit": false
     },
     {
+      "id": "muse-spark-1-3",
+      "name": "Muse Spark 1.3",
+      "vendor": "Meta",
+      "releasedAt": "2026-09-02",
+      "inputCost": 1.25,
+      "outputCost": 4.25,
+      "score": 65.4,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
       "id": "amazon-ergo",
       "name": "Amazon Ergo",
       "vendor": "Amazon",
@@ -299,13 +321,13 @@
       "localEdit": false
     },
     {
-      "id": "muse-spark-1-3",
-      "name": "Muse Spark 1.3",
-      "vendor": "Meta",
-      "releasedAt": "2026-09-02",
-      "inputCost": 1.25,
-      "outputCost": 4.25,
-      "score": 64.8,
+      "id": "grok-4-7",
+      "name": "Grok 4.7",
+      "vendor": "xAI",
+      "releasedAt": "2026-09-21",
+      "inputCost": 2,
+      "outputCost": 6,
+      "score": 64.7,
       "source": "freeegg",
       "localEdit": false
     },
@@ -317,17 +339,6 @@
       "inputCost": 0.0697,
       "outputCost": 1.4,
       "score": 64.5,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "grok-4-7",
-      "name": "Grok 4.7",
-      "vendor": "xAI",
-      "releasedAt": "2026-09-21",
-      "inputCost": 2,
-      "outputCost": 6,
-      "score": 64.4,
       "source": "freeegg",
       "localEdit": false
     },
