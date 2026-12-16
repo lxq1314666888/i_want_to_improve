@@ -2,6 +2,27 @@
   "version": "2026-12-09",
   "eggs": [
     {
+      "id": "bohrium-photon-10k-202612",
+      "title": "玻尔科学空间首登客户端领 10000 光子",
+      "vendor": "玻尔 Bohrium（深势科技）",
+      "category": "api-quota",
+      "score": 76,
+      "tags": {
+        "duration": "limited",
+        "region": "cn"
+      },
+      "expired": false,
+      "expiryDate": null,
+      "summary": "注册领 30 天 Plus，首登客户端再领 1 万光子",
+      "content": "深势科技科研平台「玻尔科学空间」新用户福利，光子可抵扣模型网关按量计费。\n\n- 注册：送 **30 天 Plus** 体验会员\n- 首登：下载客户端并**首次登录**领 **10,000 光子**\n- 加赠：社区周期任务另发光子（以站内为准）\n- 光子有效期：**90 天**，不可提现转赠\n\n领取步骤：\n\n1. 打开[官网](https://www.bohrium.com/bohrscience)注册并下载客户端\n2. 首次登录客户端，光子自动到账\n3. 到 token.bohrium.com 建按量 Key 调 API\n\n**注意**：可接 DeepSeek V4.1 Flash 1214、Kimi K3.1 Pro、GLM-5.4、Qwen4-Max 等；**默认仅扣光子**，用完即拒、不碰余额；社区任务与额度以[官方页面](https://www.bohrium.com/bohrscience)为准。",
+      "images": [],
+      "link": "https://www.bohrium.com/bohrscience",
+      "publishedAt": "2026-12-15",
+      "updatedAt": "2026-12-15",
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
       "id": "fortytwo-free-tier-202612",
       "title": "Fortytwo 免费调 DeepSeek V4.1 Flash 1017",
       "vendor": "Fortytwo",
