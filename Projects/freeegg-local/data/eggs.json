@@ -2,27 +2,6 @@
   "version": "2026-12-09",
   "eggs": [
     {
-      "id": "fortytwo-free-tier-202612",
-      "title": "Fortytwo 免费调 DeepSeek V4.1 Flash 1017",
-      "vendor": "Fortytwo",
-      "category": "api-quota",
-      "score": 69,
-      "tags": {
-        "duration": "longterm",
-        "region": "global"
-      },
-      "expired": false,
-      "expiryDate": null,
-      "summary": "免费档每日 300 万输入 + 100 万输出 Token",
-      "content": "Fortytwo 模型 API 平台的免费档，模型 ID 以 `:free` 结尾即可走 Free tier。\n\n- 额度：**每日 300 万未缓存输入** + **100 万输出** Token\n- 速率：**10 次/分钟**、250 次/小时\n- 含：DeepSeek V4.1 Flash 1017 等 `:free` 模型\n- 门槛：注册即用，无需绑卡\n\n领取步骤：\n\n1. 注册 [Fortytwo](https://fortytwo.network/) 并创建 API Key\n2. 调用时把模型 ID 写成 `...:free`\n\n**注意**：窗口为**滚动 60 秒/60 分钟**，非整点重置；所有 Key 共享限额，每模型单独计数；超限返回 `429 rate_limit_exceeded`；以[官方文档](https://docs.fortytwo.network/docs/limits)为准。",
-      "images": [],
-      "link": "https://fortytwo.network/",
-      "publishedAt": "2026-12-15",
-      "updatedAt": "2026-12-15",
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
       "id": "siliconflow-referrer-16-202612",
       "title": "硅基流动实名认证领 16 元代金券",
       "vendor": "硅基流动 SiliconFlow",
@@ -1579,6 +1558,27 @@
       "link": "https://console.teleai.com.cn/model-service-web/coupon",
       "publishedAt": "2026-12-06",
       "updatedAt": "2026-12-06",
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
+      "id": "fortytwo-free-tier-202612",
+      "title": "Fortytwo 免费调 DeepSeek V4.1 Flash 1017",
+      "vendor": "Fortytwo",
+      "category": "api-quota",
+      "score": 69,
+      "tags": {
+        "duration": "longterm",
+        "region": "global"
+      },
+      "expired": false,
+      "expiryDate": null,
+      "summary": "免费档每日 300 万输入 + 100 万输出 Token",
+      "content": "Fortytwo 模型 API 平台的免费档，模型 ID 以 `:free` 结尾即可走 Free tier。\n\n- 额度：**每日 300 万未缓存输入** + **100 万输出** Token\n- 速率：**10 次/分钟**、250 次/小时\n- 含：DeepSeek V4.1 Flash 1017 等 `:free` 模型\n- 门槛：注册即用，无需绑卡\n\n领取步骤：\n\n1. 注册 [Fortytwo](https://fortytwo.network/) 并创建 API Key\n2. 调用时把模型 ID 写成 `...:free`\n\n**注意**：窗口为**滚动 60 秒/60 分钟**，非整点重置；所有 Key 共享限额，每模型单独计数；超限返回 `429 rate_limit_exceeded`；以[官方文档](https://docs.fortytwo.network/docs/limits)为准。",
+      "images": [],
+      "link": "https://fortytwo.network/",
+      "publishedAt": "2026-12-15",
+      "updatedAt": "2026-12-15",
       "source": "freeegg",
       "localEdit": false
     },
