@@ -2,6 +2,27 @@
   "version": "2026-12-09",
   "eggs": [
     {
+      "id": "antdigital-dtmaas-newuser-202612",
+      "title": "蚂蚁数科 DTMaaS 新客送 1000 Credit",
+      "vendor": "蚂蚁数科",
+      "category": "credits",
+      "score": 68,
+      "tags": {
+        "duration": "limited",
+        "region": "cn"
+      },
+      "expired": false,
+      "expiryDate": null,
+      "summary": "新客免费领 1000 Credits，约 2000 次对话",
+      "content": "蚂蚁数科大模型服务平台 DTMaaS 的 Token Plan 新客免费版，0 元领取，可在控制台建 API Key 调用。\n\n- 额度：**1000 Credits**，**新客限 1 次**\n- 官方换算：约 **2000 次对话** / 48 张高清图 / 10 秒视频\n- 范围：文本、图像、视频、向量等 20+ 主流模型\n- 接入：OpenAI 兼容 API，换模型名即换模型\n\n领取步骤：\n\n1. 打开 [DTMaaS 官网](https://maas.antdigital.com/) 登录\n2. 进**控制台**领取免费版（新客限 1 次）\n3. 建 **Token Plan for Agent** 类型 API Key 后调用\n\n**注意**：官方**未公示** Credits 有效期与活动截止日；付费档为按月订阅，注意别误订；细则以[官方定价页](https://maas.antdigital.com/pricing)为准。",
+      "images": [],
+      "link": "https://maas.antdigital.com/",
+      "publishedAt": "2026-12-18",
+      "updatedAt": "2026-12-18",
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
       "id": "siliconflow-referrer-16-202612",
       "title": "硅基流动实名认证领 16 元代金券",
       "vendor": "硅基流动 SiliconFlow",
