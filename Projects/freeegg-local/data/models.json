@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-19",
+  "version": "2026-12-20",
   "models": [
     {
       "id": "gpt-6-3-astra",
@@ -189,23 +189,23 @@
       "localEdit": false
     },
     {
+      "id": "kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "vendor": "Moonshot AI",
+      "releasedAt": "2026-10-23",
+      "inputCost": 0.207,
+      "outputCost": 8.1,
+      "score": 67.9,
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
       "id": "qwen4-max",
       "name": "Qwen4 Max",
       "vendor": "Alibaba",
       "releasedAt": "2026-11-16",
       "inputCost": 1.425,
       "outputCost": 4.275,
-      "score": 67.9,
-      "source": "freeegg",
-      "localEdit": false
-    },
-    {
-      "id": "kimi-k3-1-pro",
-      "name": "Kimi K3.1 Pro",
-      "vendor": "Moonshot AI",
-      "releasedAt": "2026-10-23",
-      "inputCost": 1.35,
-      "outputCost": 6.75,
       "score": 67.9,
       "source": "freeegg",
       "localEdit": false
@@ -281,8 +281,8 @@
       "name": "DeepSeek V4.1 Flash 1017",
       "vendor": "DeepSeek",
       "releasedAt": "2026-10-17",
-      "inputCost": 0.1,
-      "outputCost": 0.4,
+      "inputCost": 0.098,
+      "outputCost": 0.294,
       "score": 66.3,
       "source": "freeegg",
       "localEdit": false
