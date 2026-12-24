@@ -1,19 +1,19 @@
 # 赛博鸡蛋 · 云端采集加工清单
 
 - 数据源：freeegg.top（2026-12-09），云端 Worker 定时采集
-- 生成时间：2026-12-23T23:23:59.187Z
-- 集合：eggs · 共 111 条 · 未过期 61 条 · 已过期 50 条
+- 生成时间：2026-12-24T06:34:18.875Z
+- 集合：eggs · 共 112 条 · 未过期 62 条 · 已过期 50 条
 
 ## 一、概览
 
 | 类别 | 条数 | 副业视角 |
 | --- | --- | --- |
 | Token 额度 | 13 | 直接顶钱用：做内容/开发工具的算力成本归零 |
-| 积分/点数 | 29 | 每天签到攒积分 ≈ 每天白得几十块额度，适合"羊毛日报"选题 |
+| 积分/点数 | 30 | 每天签到攒积分 ≈ 每天白得几十块额度，适合"羊毛日报"选题 |
 | API 免费档 | 18 | 注册即得 Key：适合接 API、做小工具、聚合网关类副业 |
 | 其他 | 1 | 待人工判断 |
 
-- 地域分布：国内 49 / 国外 12
+- 地域分布：国内 50 / 国外 12
 
 ## 二、可薅清单（按评分排序）
 
@@ -58,7 +58,7 @@
 | 37 | AMD TokenFactory 免费 API | AMD | API 免费档 | 65 | 长期 | - | 注册领 Key，免费池常驻多款模型 | https://developer.amd.com.cn/radeon/tokenfactory |
 | 38 | OpenRouter 免费模型池 | OpenRouter | API 免费档 | 65 | 长期 | - | 免费模型池：多款 $0 模型，以模型页实时为准 | https://openrouter.ai/models?max_price=0 |
 | 39 | 阿里云百炼新人最高 7000 万 | 阿里云百炼 | Token 额度 | 65 | 长期 | - | 每模型送 100 万 Token，多模型叠加最高 7000 万 | https://www.aliyun.com/product/bailian |
-| 40 | 蚂蚁百灵每月 1 日送 10 元券 | 蚂蚁百灵 | 积分/点数 | 63 | 长期 | - | 每月 1 日发 10 元抵扣券，新用户再送 20 元 | https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/ |
+| 40 | WorkBuddy Hy4.1 flash 限免 | WorkBuddy | 积分/点数 | 64 | 限时 | 39 天 | Hy4.1 flash 限免至 2027-01-31，每日送额度 | https://www.workbuddy.cn/ |
 
 ## 三、已过期（供选题复盘参考）
 

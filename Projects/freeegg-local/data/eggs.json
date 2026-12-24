@@ -2,6 +2,27 @@
   "version": "2026-12-09",
   "eggs": [
     {
+      "id": "tencent-ima-daily-50-202612",
+      "title": "腾讯 ima 每日登录领 50 算力",
+      "vendor": "腾讯",
+      "category": "credits",
+      "score": 56,
+      "tags": {
+        "duration": "limited",
+        "region": "cn"
+      },
+      "expired": false,
+      "expiryDate": null,
+      "summary": "客户端每日登录领 50 算力，7 天有效",
+      "content": "腾讯 AI 知识库 ima 的客户端每日登录福利，基础功能（知识库、AI 搜索、文档解读）本身永久免费。\n\n- 额度：**每日登录领 50 算力**，**7 天有效**\n- 加赠：同周连续满 7 天另有随机奖励\n- 实测（2026-12）：以客户端「用量统计 → 每日登录福利」为准\n- 活动期：**2026-08-31 ~ 12-31**（可能到期）\n\n领取步骤：\n\n1. 下载 ima 客户端（PC / 手机）并登录\n2. 进「**用量统计 → 每日登录福利**」领取\n\n**注意**：规则数字**官方未公开公示**，为社区实测口径，以客户端内显示为准；算力按所选模型倍率扣减；活动到期可能调整或下架。",
+      "images": [],
+      "link": "https://ima.qq.com/",
+      "publishedAt": "2026-12-23",
+      "updatedAt": "2026-12-23",
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
       "id": "antdigital-dtmaas-newuser-202612",
       "title": "蚂蚁数科 DTMaaS 新客送 1000 Credit",
       "vendor": "蚂蚁数科",
@@ -1542,22 +1563,22 @@
     },
     {
       "id": "workbuddy-hy4-flash-free-202611",
-      "title": "WorkBuddy Hy4 flash 限免",
+      "title": "WorkBuddy Hy4.1 flash 限免",
       "vendor": "WorkBuddy",
       "category": "credits",
-      "score": 59,
+      "score": 64,
       "tags": {
         "duration": "limited",
         "region": "cn"
       },
       "expired": false,
-      "expiryDate": "2026-12-31T23:59:59+08:00",
-      "summary": "Hy4 flash 限免至 12 月底，每日送免费额度",
-      "content": "腾讯混元 Hy4 flash 于 11 月 16 日上线，WorkBuddy 国内版与国际版同步首发，端内限时免费，现延长到 12 月底。\n\n- 时间：11-16 起至 **12-31** 23:59（北京时间）\n- 计费：消耗速度 **0.00x**，每日免费额度内不扣积分\n- 定位：更轻量、更高效的日常主力，适合办公等高频场景\n- 规格：224B 总参数、激活 12B，多模态 1M 上下文\n- 触顶：可消耗积分继续用，页面会提示额度重置时间\n\n领取步骤：\n\n1. 打开 [WorkBuddy](https://www.workbuddy.cn/events/invite?inviteCode=q7o0tysqotds0rh) 注册并下载客户端\n2. 输入框下方模型选择器选「Hy4 flash 限时免费」\n3. 确认消耗速度显示 **0.00x** 再开跑\n\n**注意**：生图、生视频会切到多模态模型按正常规则扣积分；上下文窗口客户端最高 960K（模型支持 1M）；额度与倍率以客户端实显为准。",
+      "expiryDate": "2027-01-31T23:59:59+08:00",
+      "summary": "Hy4.1 flash 限免至 2027-01-31，每日送额度",
+      "content": "腾讯混元 Hy4.1 flash 于 12-24 发布并开源，已接入 WorkBuddy，端内限时免费至 2027-01-31。\n\n- 时间：**至 2027-01-31** 23:59（北京时间）\n- 计费：消耗速度 **0.00x**，每日免费额度内不扣积分\n- 定位：更轻量、高效的日常主力，适合办公等高频场景\n- 提升：较 Hy4 flash **提速 25%**、Token 消耗**减少 30%+**\n- 触顶：可消耗积分继续用，页面提示额度重置时间\n\n领取步骤：\n\n1. 打开 [WorkBuddy](https://www.workbuddy.cn/) 注册并下载客户端\n2. 输入框下方模型选择器选 **Hy4.1 flash**\n3. 确认消耗速度显示 **0.00x** 再开跑\n\n**注意**：官方**未公布**每日额度数值，以客户端实显为准；生图、生视频会切到多模态模型按正常规则扣积分；额度与倍率以客户端为准。",
       "images": [],
-      "link": "https://www.workbuddy.cn/events/invite?inviteCode=q7o0tysqotds0rh",
+      "link": "https://www.workbuddy.cn/",
       "publishedAt": "2026-11-16",
-      "updatedAt": "2026-11-16",
+      "updatedAt": "2026-12-24",
       "source": "freeegg",
       "localEdit": false
     },
