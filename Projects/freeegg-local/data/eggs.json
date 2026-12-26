@@ -813,14 +813,14 @@
         "duration": "limited",
         "region": "cn"
       },
-      "expired": false,
+      "expired": true,
       "expiryDate": null,
       "summary": "限 Spark-X2.6，10 亿额度 31 天有效",
       "content": "讯飞星辰 MaaS 在 1024 开发者节放出 Spark-X2.6 免费额度，零门槛领取，额度直接绑在 API Key 上。\n\n- 额度：**10 亿 Token**，仅限 Spark-X2.6 调用\n- 模型：293B-A30B MoE，**1M 上下文**，国产算力训练\n- 门槛：注册 + 实名认证，每账号限领一次\n- 时效：领取后 **31 天**内有效，用不完作废\n\n领取步骤：\n\n1. 打开 [星辰 MaaS 首页](https://maas.xfyun.cn/overview)，登录并完成实名\n2. 「常用功能」第一格点「Spark-X2.6 赋能开发者」\n3. 选一个或新建 API Key，确认领取绑定额度\n4. 按页面示例填接口地址与模型名 spark-x2.6 即可调用\n\n**注意**：领取页底部「额度用尽自动切换按量计费」勾选后额度耗尽会直接扣款，只想白嫖记得取消勾选；31 天从领取当天起算，一时用不上先别点；官方未公布活动截止日，以领取页实显为准。",
       "images": [],
       "link": "https://maas.xfyun.cn/overview",
       "publishedAt": "2026-10-25",
-      "updatedAt": "2026-10-25",
+      "updatedAt": "2026-12-23",
       "source": "freeegg",
       "localEdit": false
     },
