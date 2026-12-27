@@ -1227,22 +1227,22 @@
     },
     {
       "id": "xunfei-loomy-202609",
-      "title": "讯飞 Loomy 每日送 5000 积分",
+      "title": "讯飞 Loomy 下载送 2000 积分",
       "vendor": "讯飞 Loomy",
       "category": "credits",
-      "score": 76,
+      "score": 70,
       "tags": {
         "duration": "longterm",
         "region": "cn"
       },
       "expired": false,
       "expiryDate": null,
-      "summary": "注册送 5000，新手任务拿满 15000，每日再送 5000",
-      "content": "讯飞 Loomy 是讯飞出品的 AI 办公搭子（桌面客户端），本地运行、数据不传云端，接入星火、DeepSeek、千问等多家模型。\n\n- 额度：**注册送 5000 永久积分**，完成新手任务再得 10000\n- 每日：**每天登录再领 5000 积分**，当日有效不可积攒\n- 模型：Qwen 3.8 Max、DeepSeek V4 Flash\n- 另含 GLM 5.2 等，设置-模型里切换\n\n使用步骤：\n\n1. 打开 [Loomy 官网](https://loomy.xunfei.cn/download)下载客户端\n2. 注册登录领取积分，完成新手任务拿满 15000\n3. 设置-模型里按需切换模型开工\n\n**注意**：邀请 1 人双方得 5000 永久积分；官方积分包定价 19.9 元 / 5000 积分，每日 5000 约等于每天 19.9 元额度；以客户端内实际为准。",
+      "summary": "下载送 2000 积分，每日签到再领",
+      "content": "讯飞 Loomy 是讯飞出品的 AI 办公搭子（桌面客户端），本地运行、数据不传云端，接入星火、DeepSeek、千问等多家模型。\n\n- 下载：**下载即送 2000 体验积分**\n- 每日：**每日签到再领当日额度**，当日有效不可积攒\n- 新手：完成新手任务另有奖励\n- 模型：Qwen、DeepSeek、GLM 等，输入框下方直接切换\n\n使用步骤：\n\n1. 打开 [Loomy 下载页](https://loomy.xunfei.cn/download) 装客户端\n2. 注册登录领下载积分，在「个人积分页」做新手任务\n3. 每天在首页右下角「每日积分签到」卡片点「立即领取」\n\n**注意**：每日额度官方公示为「以卡片显示为准」，不写死数字，不同阶段可能调整；签到积分当日有效、过期不累积；以客户端实显与[官方积分文档](https://loomy.xunfei.cn/docs/user-guide/credits)为准。",
       "images": [],
       "link": "https://loomy.xunfei.cn/download",
       "publishedAt": "2026-09-09",
-      "updatedAt": "2026-09-18",
+      "updatedAt": "2026-12-26",
       "source": "freeegg",
       "localEdit": false
     },

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-26",
+  "version": "2026-12-27",
   "models": [
     {
       "id": "claude-opus-5-6",
@@ -325,8 +325,8 @@
       "name": "DeepSeek V4.1 Flash 1017",
       "vendor": "DeepSeek",
       "releasedAt": "2026-10-17",
-      "inputCost": 0.045,
-      "outputCost": 0.25,
+      "inputCost": 0.04,
+      "outputCost": 0.3,
       "score": 66.4,
       "source": "freeegg",
       "localEdit": false
