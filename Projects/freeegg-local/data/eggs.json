@@ -2,6 +2,27 @@
   "version": "2026-12-09",
   "eggs": [
     {
+      "id": "workbuddy-intl-checkin-202612",
+      "title": "WorkBuddy 国际版每日签到领 25 积分",
+      "vendor": "WorkBuddy",
+      "category": "credits",
+      "score": 66,
+      "tags": {
+        "duration": "longterm",
+        "region": "global"
+      },
+      "expired": false,
+      "expiryDate": null,
+      "summary": "每日签到 25 积分，满 7 天加赠 50",
+      "content": "WorkBuddy 国际版每日签到领积分，连续签到有阶梯加赠（实测 2026-12，以客户端实显为准）。\n\n- 每日：签到 **25 积分**\n- 满 **3** 天：加赠 **50 积分**\n- 满 **7** 天：再加赠 **50 积分**\n- 满 **14** 天：再加赠 **100 积分**\n- 另：**不定期开放限免模型**，名单以客户端为准\n\n领取步骤：\n\n1. 打开 [WorkBuddy 国际版](https://workbuddy.ai/) 下载客户端并登录\n2. 每日在客户端内签到领积分\n3. 连续签到解锁阶梯加赠\n\n**注意**：官方网页**未公示**具体数值，以上为客户端实测口径；积分有效期与限免名单以客户端实显为准。",
+      "images": [],
+      "link": "https://workbuddy.ai/",
+      "publishedAt": "2026-12-28",
+      "updatedAt": "2026-12-28",
+      "source": "freeegg",
+      "localEdit": false
+    },
+    {
       "id": "tencent-ima-daily-50-202612",
       "title": "腾讯 ima 每日登录领 50 算力",
       "vendor": "腾讯",
@@ -137,7 +158,7 @@
         "duration": "limited",
         "region": "global"
       },
-      "expired": false,
+      "expired": true,
       "startsAt": "2026-12-01T00:00:00+08:00",
       "preview": true,
       "expiryDate": "2026-12-14T23:59:59+08:00",
@@ -152,7 +173,7 @@
     },
     {
       "id": "autoclaw-weekly-100m-202611w4",
-      "title": "AutoClaw 本周领 1 亿积分，可用 GLM-5.4",
+      "title": "AutoClaw 每周登录领 1 亿积分",
       "vendor": "智谱",
       "category": "credits",
       "score": 72,
@@ -160,16 +181,16 @@
         "duration": "limited",
         "region": "cn"
       },
-      "expired": false,
+      "expired": true,
       "startsAt": "2026-11-23T00:00:00+08:00",
       "preview": true,
       "expiryDate": "2026-11-29T23:59:59+08:00",
-      "summary": "登录领 1 亿积分，可跑 GLM-5.4",
-      "content": "AutoClaw 每周福利：11 月 23 日 0:00 至 11 月 29 日 23:59 登录国内版，即领 1 亿积分。\n\n- 额度：**1 亿积分**（客户端内显示，实测 2026-11）\n- 官方口径：公告称 **100M Tokens**，与积分非同一单位\n- 模型：支持 **GLM-5.4** 等\n- 门槛：活动期间登录即可，每账号限领一次\n\n领取步骤：\n\n1. 打开 [AutoClaw 国内版](https://autoclaw.zhipuai.cn/)下载桌面端并登录\n2. 登录后额度自动到账\n3. 新建任务即开始消耗\n\n**注意**：奖励 11 月 29 日 23:59 统一失效，不结转；仅国内版账号可参与；细则见[官方公告](https://autoclaw.zhipuai.cn/blog/news/)。",
+      "summary": "活动期间登录领 1 亿积分，可用 GLM-5.4",
+      "content": "AutoClaw 每周福利：活动周内登录国内版即领 1 亿积分（下一期以官方公告为准）。\n\n- 额度：**1 亿积分**（客户端内显示，实测 2026-11）\n- 官方口径：公告称 **100M Tokens**，与积分非同一单位\n- 模型：支持 **GLM-5.4** 等\n- 门槛：活动期间登录即可，每账号限领一次\n\n领取步骤：\n\n1. 打开 [AutoClaw 国内版](https://autoclaw.zhipuai.cn/)下载桌面端并登录\n2. 登录后额度自动到账\n3. 新建任务即开始消耗\n\n**注意**：**上期 11-23~11-29 已结束**，新一期官方未公告；奖励当周失效、不结转；仅国内版账号可参与；细则见[官方公告](https://autoclaw.zhipuai.cn/blog/news/)。",
       "images": [],
       "link": "https://autoclaw.zhipuai.cn/blog/news/",
       "publishedAt": "2026-11-24",
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-12-28",
       "source": "freeegg",
       "localEdit": false
     },
@@ -204,7 +225,7 @@
         "duration": "limited",
         "region": "cn"
       },
-      "expired": false,
+      "expired": true,
       "expiryDate": "2026-11-30T23:59:59+08:00",
       "summary": "匿名模型 HungerG 限免 7 天，选它即免费",
       "content": "Qoder CN 官方文档挂出的匿名模型限免活动，身份未公布，选它调用不扣 Credits。\n\n- 额度：调用 **0 Credits**，不设每日次数上限\n- 模型：匿名模型 **HungerG**，思考四档都免费\n- 适用：CN 版个人用户含免费与体验版；企业订阅不适用\n- 门槛：无需领取，Credits 为 0 也能直接用\n- 范围：仅 Qoder CN，IDE、插件、CLI 暂不支持\n\n使用步骤：\n\n1. 打开 [Qoder 中文站](https://qoder.cn/)，更新客户端到最新版；活动见[官方文档](https://docs.qoder.cn/events/hungerg-free)\n2. 在模型选择器里选 **HungerG**，直接对话或跑任务\n3. 用量面板可核对未扣 Credits\n\n**注意**：活动 **11 月 23 日 24:00 至 11 月 30 日 24:00（UTC+8）**；仅 HungerG 本身免费，其他模型按对应系数计费；高峰可能排队，付费用户优先；规则以官方文档为准。",
@@ -267,7 +288,7 @@
         "duration": "limited",
         "region": "cn"
       },
-      "expired": false,
+      "expired": true,
       "expiryDate": "2026-11-29T23:59:59+08:00",
       "summary": "报名领 2000 积分 + 200 元券，每日再领 1000",
       "content": "华为与小红书科技联合主办的 Skill 创新赛道，为参赛选手准备积分与云资源代金券，名额有限。\n\n- 报名礼：**2000 积分**，报名即可领\n- 新人加码：报名后首开通码道再送 **3000 积分**\n- 每日签到：**1000 积分/天**，所有参赛选手\n- 代金券：**200 元华为云无门槛云资源券**\n- 报名截止：2026-11-29，积分有效期至 12/26\n- 代金券发放：11/12 ～ 11/24，工作日 10:00\n- 门槛：需实名认证，限华为云主账号\n- [领取方法](https://developer.huaweicloud.com/competition/information/1300000350/html1)\n\n领取步骤：\n\n1. 点击「去领取」完成大赛报名与实名认证\n2. 等约 10 分钟，登录码道 CodeArts 网页端或 IDE\n3. 头像「活动福利」领报名礼，之后每天领 1000\n4. 云宝助手发送口令领 200 元代金券\n\n**注意**：代金券每人限领一次、子账号不可领；作品须用码道或果办开发并提交。",
@@ -372,7 +393,7 @@
         "duration": "limited",
         "region": "cn"
       },
-      "expired": false,
+      "expired": true,
       "expiryDate": "2026-11-19T23:59:59+08:00",
       "summary": "原生多模态旗舰，上线 2 周免费，需绑支付宝",
       "content": "蚂蚁百灵 11 月 5 日上线新一代原生多模态模型 Ling-3.2-flash，上线起 2 周内调用不计费。\n\n- 规格：560B 总参数、25B 激活，1M 上下文\n- 多模态：原生支持图像、文本与视频输入\n- 额度：限免期输入、输出、缓存读取全 **¥0**\n- 接口：OpenAI 与 Anthropic 双协议\n- 端点：api.ant-ling.com/v1\n- 门槛：需绑支付宝开通服务，API 的 QPS 限 2\n\n领取步骤：\n\n1. 打开 [API 控制台](https://chat.ant-ling.com/open)注册登录\n2. 绑定支付宝并开通百灵模型服务\n3. 创建令牌，model 填 Ling-3.2-flash 即可调\n\n**注意**：2 周从 11/5 上线起算，官方未公布恢复后的原价；同期 3.1-flash 2.5 折、3.0-flash 2.8 折优惠中，对话页也能在线体验。",
@@ -834,7 +855,7 @@
         "duration": "limited",
         "region": "cn"
       },
-      "expired": false,
+      "expired": true,
       "expiryDate": "2026-11-30T23:59:59+08:00",
       "summary": "实名后每日 1 亿 Token，服务不稳定，仅到 11 月底",
       "content": "七牛云 1024 程序员节上线 Conatus 融合模型，实名后每日送 1 亿 Token，不充值也能用。\n\n- 额度：**每日 1 亿 Token**，输入、输出、缓存输入都计入\n- 限时：**10 月 24 日 ～ 11 月 30 日 23:59**，到期即停\n- 规格：1M 上下文、128K 输出，支持工具调用与图像理解\n- 接口：OpenAI 与 Anthropic 双协议通吃\n\n领取步骤：\n\n1. 打开 [七牛云活动页](https://www.qiniu.com/ai/free-models/conatus-2026)，登录做实名\n2. 控制台模型页创建 API Key，同账号共用一个额度池\n\nBaseURL：https://api.qnaigc.com/v1，模型名 **qiniu/conatus-free**。\n\n**注意**：**服务不稳定**，实测时好时坏、说停就停，别当主力；单笔充值 >100 元（含历史）可升每日 10 亿，多笔不累加；每日清零、用完即拒，不扣余额；底层模型匿名轮换、无 SLA。",
@@ -855,14 +876,14 @@
         "duration": "limited",
         "region": "cn"
       },
-      "expired": false,
+      "expired": true,
       "expiryDate": null,
       "summary": "网安模型平台，每日签到领 3500 万 Token",
       "content": "无问社区（wwlib.cn）是网安垂直大模型平台，十月 Token 活动总盘子 3000 亿，注册即可参与。\n\n- 每日签到：**3500 万 Token/天**，访问开发者控制台自动到账\n- 十月兑换码：**WUWEN_OCT_TOKEN_TICKET**，在礼品卡页兑换\n- 转发奖励：活动原文转发朋友圈集 30 赞，得 **1 亿 Token**\n- 模型：N1PROMAX、N1PROFLASH、N1、WUWEN、MINI、G1\n\n领取步骤：\n\n1. 打开 [领取链接](https://www.wwlib.cn/index.php/login/icode/4a15b80af3a5ef4c)注册账号\n2. 每日访问开发者控制台，签到 Token 自动到账\n3. 礼品卡页输入兑换码，叠加额度\n\n**注意**：官方未公示活动截止日，兑换码建议尽早兑换；额度有效期与模型计费以控制台实际显示为准。",
       "images": [],
       "link": "https://www.wwlib.cn/index.php/login/icode/4a15b80af3a5ef4c",
       "publishedAt": "2026-10-16",
-      "updatedAt": "2026-10-16",
+      "updatedAt": "2026-12-28",
       "source": "freeegg",
       "localEdit": false
     },
@@ -897,7 +918,7 @@
         "duration": "limited",
         "region": "cn"
       },
-      "expired": false,
+      "expired": true,
       "expiryDate": "2026-12-24T00:00:00+08:00",
       "summary": "QClaw 老用户迁移 WorkBuddy 得 1000 积分",
       "content": "腾讯 QClaw（小龙虾）宣布 2026-12-24 停止运营，存量用户迁移数据可获 WorkBuddy 积分补贴。\n\n- 补贴：**1000 WorkBuddy 积分**，到账后有效期 1 个月\n- 条件：完成 WorkBuddy 授权并实际完成有效数据迁移\n- 范围：此前是否已用 WorkBuddy 均可领\n- 附加：迁移新用户首购单月会员再赠 500 到 5000 积分\n\n领取步骤：\n\n1. 打开[迁移页面](https://qclaw.qq.com/migration)登录 QClaw 账号\n2. 登录或注册 WorkBuddy 完成授权，确认迁移范围\n3. 在 QClaw 客户端运行一键迁移助手，补贴 24 小时内自动到账\n\n**注意**：仅限 QClaw 存量用户，新注册已关闭；仅支持个人版 WorkBuddy 账号；补贴积分 1 个月有效；首购赠送积分 7 个工作日内自动发放。",
@@ -1592,7 +1613,7 @@
         "duration": "limited",
         "region": "cn"
       },
-      "expired": false,
+      "expired": true,
       "expiryDate": "2026-12-15T23:59:59+08:00",
       "summary": "10 亿 Token 限时领，12 月 15 日截止",
       "content": "天翼 AI 开放平台随 Xing4.1-Preview 上线推出限时领券，0 元换原价 999 元的 10 亿 Token 资源包。\n\n- 额度：**10 亿 Token**，仅限 Xing4.1-Preview 调用\n- 适用模型：285B 稀疏 MoE，17B 激活，原生 1M 上下文\n- 领取期限：**2026-11-27 至 12-15**，每账号限领一次\n- 时效：领券后 **10 天内**核销，逾期券作废\n\n领取步骤：\n\n1. 打开 [活动页](https://console.teleai.com.cn/model-service-web/coupon) 登录\n2. 领取「Xing4.1-Preview 10 亿 Token 抵扣券」\n3. 到订单页用券 0 元开通资源包，核销后额度到账\n\n**注意**：券需在 12 月 15 日前领取、领后 10 天内核销；额度只能调 Xing4.1-Preview，核销前留意关闭后付费，避免超额扣费。",
