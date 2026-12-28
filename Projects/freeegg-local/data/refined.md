@@ -1,7 +1,7 @@
 # 赛博鸡蛋 · 云端采集加工清单
 
 - 数据源：freeegg.top（2026-12-09），云端 Worker 定时采集
-- 生成时间：2026-12-27T22:34:49.181Z
+- 生成时间：2026-12-28T07:14:15.126Z
 - 集合：eggs · 共 112 条 · 未过期 59 条 · 已过期 53 条
 
 ## 一、概览
@@ -22,7 +22,7 @@
 | 1 | WorkBuddy 签到领 100 积分 | WorkBuddy | 积分/点数 | 93 | 长期 | - | 每日签到领 100 积分，体验版每月再送 500 | https://www.workbuddy.cn/events/invite?inviteCode=q7o0tysqotds0rh |
 | 2 | 豆包电脑版签到领 200 额度 | 字节跳动 | 积分/点数 | 85 | 限时 | - | 电脑版签到领 200 额度，任务每项 100 | https://www.doubao.com/pc/agent-explore |
 | 3 | Qoder 免费用 Qwen3.8-Flash | 阿里云 Qoder | 积分/点数 | 82 | 长期 | - | Flash 每日免费额度，官方未设截止 | https://qoder.cn/activities?referral_code=40lCR97yJ2EwoNKavQ5pOCF4pOZjXtxe |
-| 4 | 商汤小浣熊每日免费 300 积分 | 商汤小浣熊 | 积分/点数 | 77 | 长期 | - | 每日 300 积分改为手动领，逾期作废 | https://xiaohuanxiong.com/ |
+| 4 | 商汤小浣熊每日免费 300 积分 | 商汤小浣熊 | 积分/点数 | 81 | 长期 | - | 每日 300 积分改为手动领，逾期作废 | https://xiaohuanxiong.com/ |
 | 5 | 玻尔科学空间首登客户端领 10000 光子 | 玻尔 Bohrium（深势科技） | API 免费档 | 76 | 限时 | - | 注册领 30 天 Plus，首登客户端再领 1 万光子 | https://www.bohrium.com/bohrscience |
 | 6 | 云工开物学生 300 元代金券 | 阿里云 | 积分/点数 | 76 | 限时 | 94 天 | 学生认证每 12 个月领 300 元，可抵云服务器与大模型服务 | https://university.aliyun.com/buycenter/ |
 | 7 | OpenCode 内置免费模型 | OpenCode | API 免费档 | 76 | 长期 | - | 内置免费模型，免登录、免绑卡、免 Key | https://opencode.ai/zh |
