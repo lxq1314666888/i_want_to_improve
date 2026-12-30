@@ -1,7 +1,7 @@
 # 赛博鸡蛋 · 云端采集加工清单
 
 - 数据源：freeegg.top（2026-12-09），云端 Worker 定时采集
-- 生成时间：2026-12-29T20:17:54.353Z
+- 生成时间：2026-12-30T07:01:14.273Z
 - 集合：eggs · 共 113 条 · 未过期 59 条 · 已过期 54 条
 
 ## 一、概览
@@ -50,7 +50,7 @@
 | 29 | 蚂蚁数科 DTMaaS 新客送 1000 Credit | 蚂蚁数科 | 积分/点数 | 68 | 限时 | - | 新客免费领 1000 Credits，约 2000 次对话 | https://maas.antdigital.com/ |
 | 30 | Cline 免费模型池 | Cline | API 免费档 | 68 | 长期 | - | 免 Key 免绑卡，免费池剩 5 款 | https://cline.bot/ |
 | 31 | WorkBuddy 国际版每日签到领 25 积分 | WorkBuddy | 积分/点数 | 66 | 长期 | - | 每日签到 25 积分，满 7 天加赠 50 | https://workbuddy.ai/ |
-| 32 | 讯飞 AStudio 每日领 100 积分 | 讯飞 AStudio | 积分/点数 | 66 | 长期 | - | 体验版每日 100 积分，新人再送 1000 | https://agent.xfyun.cn/studio-download |
+| 32 | 讯飞 AStudio 每日领 100 积分 | 讯飞 AStudio | 积分/点数 | 66 | 长期 | - | 体验版每日 100 积分，新人再送 1000 | https://agent.xfyun.cn/join/H3R7RBQ468 |
 | 33 | 白鹿 AI 注册送 8000 Credits 与 3.1 亿 Tokens | 白鹿 AI | API 免费档 | 65 | 长期 | - | 注册送 8000 Credits 与 3.1 亿 Tokens | https://bailucode.com/auth/register?invite=INV-RF28-WZB3-JJF2 |
 | 34 | 云知声 U Plan 每周 2500 积分 | 云知声 | 积分/点数 | 65 | 长期 | - | 每周 2500 积分，含 ASR 8 小时、TTS 4 万字 | https://maas.unisound.com/token-plan |
 | 35 | AMD TokenFactory 免费 API | AMD | API 免费档 | 65 | 长期 | - | 注册领 Key，免费池常驻多款模型 | https://developer.amd.com.cn/radeon/tokenfactory |
